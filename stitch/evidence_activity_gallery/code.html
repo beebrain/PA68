@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Evidence Gallery | The Academic Curator</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-bright": "#f8f9fe",
+              "on-secondary-fixed": "#241a00",
+              "on-surface-variant": "#414750",
+              "inverse-surface": "#2e3135",
+              "inverse-on-surface": "#f0f0f6",
+              "tertiary-container": "#375c91",
+              "on-tertiary": "#ffffff",
+              "on-surface": "#191c20",
+              "tertiary-fixed-dim": "#a7c8ff",
+              "on-tertiary-fixed-variant": "#1f477b",
+              "on-tertiary-container": "#bed5ff",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary": "#ffffff",
+              "surface": "#f8f9fe",
+              "primary-fixed-dim": "#9dcaff",
+              "on-secondary-container": "#725a00",
+              "secondary-container": "#fcd353",
+              "on-primary-fixed-variant": "#00497c",
+              "surface-variant": "#e1e2e8",
+              "primary-container": "#1a5e97",
+              "surface-dim": "#d9dadf",
+              "secondary": "#745b00",
+              "on-tertiary-fixed": "#001b3c",
+              "on-primary-fixed": "#001d36",
+              "on-error": "#ffffff",
+              "tertiary-fixed": "#d5e3ff",
+              "on-primary-container": "#b6d6ff",
+              "error": "#ba1a1a",
+              "on-primary": "#ffffff",
+              "on-error-container": "#93000a",
+              "inverse-primary": "#9dcaff",
+              "outline-variant": "#c1c7d1",
+              "surface-container-high": "#e7e8ed",
+              "tertiary": "#1c4478",
+              "secondary-fixed-dim": "#eac244",
+              "on-secondary-fixed-variant": "#574400",
+              "primary-fixed": "#d1e4ff",
+              "on-background": "#191c20",
+              "surface-tint": "#1f619b",
+              "error-container": "#ffdad6",
+              "surface-container": "#edeef3",
+              "background": "#f8f9fe",
+              "surface-container-highest": "#e1e2e8",
+              "primary": "#004677",
+              "outline": "#727781",
+              "surface-container-low": "#f2f3f9",
+              "secondary-fixed": "#ffe089"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Public Sans"],
+              "label": ["Public Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .font-plus-jakarta { font-family: 'Plus Jakarta Sans', sans-serif; }
+      .font-public-sans { font-family: 'Public Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-background font-body text-on-surface">
+<!-- SideNavBar (Shared Component) -->
+<aside class="fixed left-0 top-0 h-full w-72 bg-slate-100 dark:bg-slate-950 flex flex-col py-6 gap-2">
+<div class="px-6 mb-8">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-12 h-12 rounded-lg bg-primary-container flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined text-2xl">account_balance</span>
+</div>
+<div>
+<h2 class="text-lg font-black uppercase tracking-widest text-blue-900 dark:text-blue-100 leading-tight">Distinguished Archive</h2>
+<p class="text-xs font-medium text-slate-500">Professional Portfolio</p>
+</div>
+</div>
+<button class="w-full py-3 px-4 bg-secondary-container text-on-secondary-container rounded-lg font-bold text-sm shadow-sm hover:shadow-md transition-all">
+                Submit for Review
+            </button>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-3 px-6 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all translate-x-1 duration-150" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-plus-jakarta font-medium">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="font-plus-jakarta font-medium">PA Agreements</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-plus-jakarta font-medium">Student Outcomes</span>
+</a>
+<!-- Active Tab: Evidence Gallery -->
+<a class="flex items-center gap-3 px-6 py-3 text-blue-900 dark:text-blue-50 font-bold border-l-4 border-amber-400 bg-white dark:bg-slate-900 transition-all" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">collections_bookmark</span>
+<span class="font-plus-jakarta">Evidence Gallery</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all" href="#">
+<span class="material-symbols-outlined">folder_open</span>
+<span class="font-plus-jakarta font-medium">Document Repository</span>
+</a>
+</nav>
+<div class="mt-auto px-6 space-y-1">
+<a class="flex items-center gap-3 px-4 py-2 text-slate-500 hover:text-blue-900 transition-colors" href="#">
+<span class="material-symbols-outlined">help</span>
+<span class="text-sm font-medium">Support</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 text-slate-500 hover:text-red-600 transition-colors" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span class="text-sm font-medium">Sign Out</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="ml-72 min-h-screen bg-background p-12">
+<!-- Top Navigation Anchor (Shared Component Style) -->
+<header class="flex justify-between items-center mb-16">
+<div class="space-y-1">
+<h1 class="text-5xl font-extrabold tracking-tight text-primary font-headline">Evidence Gallery</h1>
+<p class="text-on-surface-variant font-body">A curated showcase of instructional excellence and student achievement.</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="pl-10 pr-4 py-2 bg-surface-container-low border-none rounded-xl w-64 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all" placeholder="Search milestones..." type="text"/>
+</div>
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="w-10 h-10 rounded-full bg-slate-300 overflow-hidden ring-2 ring-primary-fixed">
+<img alt="Teacher Avatar" data-alt="professional portrait of a confident female teacher in a modern academic setting with soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABASHyHcv7AxuUPrt8SCN3j7c_vUv1kFA7YsOVBpUyRCzntXe3E2cX_OZkcp_5H5gwwdxxlpfkbf1k9fYSO_IRUU8axA0JXWfTKk4iNsjGWiBe8hUqP1PKwdkDAT3QPJNENfCVPMPzhagmpmjICdH8X-ICXoYkn0rrp_YNG1AO3cnDL877Cw21NWRLyNWm-qecIi0-bdLQbsL1bSyJmCR8C8eka0nh37t3enf_TlAD8mo_O1UlopoBVskF3fAFNnDIqsY8LCsZGsA-"/>
+</div>
+</div>
+</header>
+<!-- Spotlight Section: Major Project -->
+<section class="mb-24">
+<div class="grid grid-cols-12 gap-8 items-center">
+<div class="col-span-12 md:col-span-5 z-10">
+<div class="space-y-6">
+<span class="px-3 py-1 bg-secondary-fixed text-on-secondary-fixed text-xs font-bold tracking-widest uppercase rounded-full">Project Spotlight</span>
+<h2 class="text-6xl font-extrabold text-primary font-headline leading-[1.1] -ml-1">The Digital Renaissance <span class="text-secondary">.</span></h2>
+<div class="w-16 h-1 bg-secondary rounded-full"></div>
+<p class="text-lg text-on-surface-variant leading-relaxed font-body">
+                            An interdisciplinary study merging historical analysis with modern software engineering. Students reconstructed 15th-century inventions using 3D modeling software, culminating in a virtual museum exhibit.
+                        </p>
+<div class="flex gap-4 pt-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-xl font-bold flex items-center gap-2 hover:shadow-lg transition-all group">
+                                View Case Study
+                                <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<div class="flex flex-col justify-center">
+<span class="text-sm font-bold text-primary">March 2024</span>
+<span class="text-xs text-on-surface-variant">42 Students Participated</span>
+</div>
+</div>
+</div>
+</div>
+<div class="col-span-12 md:col-span-7 relative">
+<div class="absolute -top-6 -left-6 w-full h-full bg-primary-fixed rounded-2xl -z-10 translate-x-4 translate-y-4 opacity-50"></div>
+<div class="aspect-[16/10] bg-surface-container-high rounded-2xl overflow-hidden shadow-2xl relative group">
+<img alt="Virtual Exhibit" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="students in a modern computer lab collaborating on 3D architectural models with bright large monitors showing complex designs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC2vIIbMWx4bKVPOaR2gMxsF3FNaMKHMkVFfifDqndBlUAs6V4JdBaRvKyjf7JpjC8sonaej2vcz7f_7OFbPE0PXl3zAxcX39DypZKO_kEvQfFJGyb68fpy9hxJShv_rqmW606cQ1A-VoZEufqUTkBEK2tgqooC4tjKB9zYkLb-so0mSBnUXltg9CMtyISPZsxE0CK_drHRuGrPNFTpxwXDdBHB9QBEN6DASwakJfg6IUyXfcspi4LCGqvxZY5THZ7url6blMUlNXS"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent flex items-end p-8">
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-white/20 backdrop-blur-md text-white text-xs rounded-full border border-white/30">Instructional Innovation</span>
+<span class="px-3 py-1 bg-white/20 backdrop-blur-md text-white text-xs rounded-full border border-white/30">Standard 4.2</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Evidence Categories -->
+<div class="space-y-32">
+<!-- Category: Instructional Activities -->
+<section>
+<div class="flex items-baseline gap-6 mb-12">
+<h3 class="text-8xl font-black text-slate-200/50 font-headline leading-none">01</h3>
+<div class="space-y-1">
+<h4 class="text-3xl font-bold text-primary">Instructional Activities</h4>
+<p class="text-on-surface-variant max-w-xl">Evidence of active learning strategies, collaborative group work, and direct pedagogical intervention.</p>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-8">
+<!-- Evidence Card 1 -->
+<div class="group">
+<div class="aspect-square bg-surface-container-low rounded-2xl overflow-hidden mb-6 relative border-l-4 border-amber-400 transition-all hover:translate-y-[-4px]">
+<img alt="Collaborative Workshop" class="w-full h-full object-cover" data-alt="top-down view of diverse students brainstorming with colorful sticky notes on a large wooden table in a sunlit classroom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkCiV01ttCremdDKVxsU7x8Dlvu5xLpEDuuPw0MxbGYSHw4R8ZCVhcxodaNvDy-xqK7sZ5fjHYqulmp99XfG7Lf__j9oa1wLPwRPVbQ_6EFGJF9zt7IQNnVBG3O81nR6O2JCpsyc6wykwpVXNRQ9HNz7ECkgkVgdiKuZseMxfcn6FnAJYBMs7JYBOpyDHJHauLmW5Kgunc_yye4scF6SOA8VJykOsPW_avBF_orJlMd3Afs8tcy0cTUBMeBXp3kwhlX-qf-FQTDsoM"/>
+<div class="absolute inset-0 bg-primary/0 group-hover:bg-primary/20 transition-colors"></div>
+</div>
+<div class="space-y-3">
+<div class="flex items-center justify-between">
+<span class="px-3 py-1 bg-surface-variant text-on-surface-variant rounded-full text-[10px] font-bold uppercase tracking-wider">Workshop</span>
+<span class="text-xs font-medium text-secondary">Verified</span>
+</div>
+<h5 class="text-xl font-bold text-on-surface font-headline">Peer-Review Seminars</h5>
+<p class="text-sm text-on-surface-variant leading-relaxed">Implementing structured feedback loops where students evaluate peer prototypes based on accessibility standards.</p>
+</div>
+</div>
+<!-- Evidence Card 2 -->
+<div class="group">
+<div class="aspect-square bg-surface-container-low rounded-2xl overflow-hidden mb-6 relative border-l-4 border-primary transition-all hover:translate-y-[-4px]">
+<img alt="Socratic Seminar" class="w-full h-full object-cover" data-alt="close-up of a teacher facilitating a discussion in a circle of students with warm focused lighting and an engaged atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPaFOrrIqJzKydrx9EtoVVwKwj-6wyfj34OdQARt2PyM4QLIU-Pazs8Wuk8Y9VI2uVc3FTmUIphbFuASDyZA4RNNaWbMP4ozVIDQPobgBJca3Momr2O4puKVwo6TIUSPZcL4vhlt307mLJzdqF1QVnjTuL6byTOrLbJ8taW2kc8A8xzi2ppJRocuDQoHBCeuNzr2-Qec2cqcNsn58aOrGbuHL8aC6QpYiZ1Ycs8ifGTAuGX__NdFOQsZI3bHbpgF9hrrrEGiEe_mog"/>
+<div class="absolute inset-0 bg-primary/0 group-hover:bg-primary/20 transition-colors"></div>
+</div>
+<div class="space-y-3">
+<div class="flex items-center justify-between">
+<span class="px-3 py-1 bg-surface-variant text-on-surface-variant rounded-full text-[10px] font-bold uppercase tracking-wider">Direct Instruction</span>
+<span class="text-xs font-medium text-secondary">Verified</span>
+</div>
+<h5 class="text-xl font-bold text-on-surface font-headline">Socratic Inquiry Circles</h5>
+<p class="text-sm text-on-surface-variant leading-relaxed">Developing critical thinking through open-ended questioning and evidence-based argumentation in social studies.</p>
+</div>
+</div>
+<!-- Evidence Card 3 -->
+<div class="group">
+<div class="aspect-square bg-surface-container-low rounded-2xl overflow-hidden mb-6 relative border-l-4 border-amber-400 transition-all hover:translate-y-[-4px]">
+<img alt="Student Presentation" class="w-full h-full object-cover" data-alt="a confident student standing in front of a digital screen presenting a research project to an attentive class" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpDJ3mLBKy-urzrRiXSBLc48nntF181CUmbtGzEY39InQU0NqRKMJaxD5-8jF5ITEFxNFodr_rbA819L-7znNYADXmGr1ZwYGJiO_JDvUQ3WHfpeLG5Qz8S2WjQCHm6RNTBVHqpAHp3WVPa-7wzorseQEXTwyESgkNMJwuifn-tMuPHI6m69wp_EnRo-q9uohFsUCKmRqt4PQEthe72YNX1qebyc0bLBP52grdxMiJRY2MQ18LepjbV916GwGCpYMLtEroOVSNZ--_"/>
+<div class="absolute inset-0 bg-primary/0 group-hover:bg-primary/20 transition-colors"></div>
+</div>
+<div class="space-y-3">
+<div class="flex items-center justify-between">
+<span class="px-3 py-1 bg-surface-variant text-on-surface-variant rounded-full text-[10px] font-bold uppercase tracking-wider">Presentation</span>
+<span class="text-xs font-medium text-secondary">Verified</span>
+</div>
+<h5 class="text-xl font-bold text-on-surface font-headline">Capstone Defenses</h5>
+<p class="text-sm text-on-surface-variant leading-relaxed">Formal end-of-term presentations where students defend their project methodologies to an external panel.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Learning Materials -->
+<section>
+<div class="flex items-baseline gap-6 mb-12 flex-row-reverse text-right">
+<h3 class="text-8xl font-black text-slate-200/50 font-headline leading-none">02</h3>
+<div class="space-y-1">
+<h4 class="text-3xl font-bold text-primary">Learning Materials</h4>
+<p class="text-on-surface-variant max-w-xl ml-auto">Original curricula, interactive digital assets, and physical resources designed for differentiated learning.</p>
+</div>
+</div>
+<!-- Asymmetric Layout for Materials -->
+<div class="grid grid-cols-12 gap-8">
+<div class="col-span-12 lg:col-span-8">
+<div class="bg-surface-container-low rounded-3xl p-1 flex overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="w-1/2 aspect-video overflow-hidden">
+<img alt="Curriculum Design" class="w-full h-full object-cover" data-alt="close up of a laptop screen displaying a colorful and organized digital lesson plan with icons and charts" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHAO3ld3Pkgb9J8hs73NK8cMFbUMA83MM60CR2H3FE6QnBSdPtqUDRMalkNtB6Ie4n0IofeEq9Wyf2zeD5Uv6rCYs5BQAdN3kuQCetxqUJB75pa-lY_-tUhTpSC1BtrelNrHkQLNJUwOECWIB3a9PP3KDpHJHJ8IT-GuGHx3FT19az4gWRJ-3D0rNh00w-nJET-TuGbx2hZ9TyUSWPvwA1AgWZiNaYcFBa4Ds0dVoH9bAzgfXdbe3d3MS6YY7gOP7Dqn8lvnH8024X"/>
+</div>
+<div class="w-1/2 p-8 flex flex-col justify-center space-y-4">
+<span class="text-[10px] font-bold text-secondary uppercase tracking-[0.2em]">Standard 2.1: Resource Design</span>
+<h5 class="text-2xl font-bold text-primary leading-tight">Interactive Science Journals</h5>
+<p class="text-sm text-on-surface-variant">A custom-built digital workspace utilizing Notion to track longitudinal lab experiments with real-time feedback capabilities.</p>
+<a class="text-primary font-bold text-sm flex items-center gap-2 hover:underline" href="#">
+                                    Browse Repository <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-4 space-y-8">
+<div class="bg-surface-container p-6 rounded-2xl border-l-4 border-amber-400">
+<h6 class="font-bold text-primary mb-2">Math Intervention Kits</h6>
+<p class="text-sm text-on-surface-variant">Physical manipulatives designed for students requiring Tier 3 support in algebraic concepts.</p>
+</div>
+<div class="bg-surface-container p-6 rounded-2xl border-l-4 border-primary">
+<h6 class="font-bold text-primary mb-2">Podcast Lesson Series</h6>
+<p class="text-sm text-on-surface-variant">A 12-episode audio guide accompanying the "Great Expectations" literary unit for auditory learners.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Classroom Environment -->
+<section>
+<div class="flex items-baseline gap-6 mb-12">
+<h3 class="text-8xl font-black text-slate-200/50 font-headline leading-none">03</h3>
+<div class="space-y-1">
+<h4 class="text-3xl font-bold text-primary">Classroom Environment</h4>
+<p class="text-on-surface-variant max-w-xl">Spatial organization and cultural displays that foster a safe, inclusive, and stimulating learning climate.</p>
+</div>
+</div>
+<div class="grid grid-cols-4 gap-6">
+<!-- Environment Item 1 -->
+<div class="col-span-2 row-span-2 relative group overflow-hidden rounded-3xl">
+<img alt="Library Nook" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="a cozy classroom reading corner with soft pillows, bean bags, and low bookshelves under warm string lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjAyl6z7XvkKF8cB14grjMBXUlQ9HGo2-sDgOB-EeO2ZUJSQRdO0nN9yIyHcS2ll6s3YiFZyxjlQeh2Gla5SxrQvEcvoKLolsf5t-CDE1ms3_6naiTGYRI63Qq_XurSV2VpZaTtOvB8ipcqXyIgg2vp1FhT5R59CD3-LLpYkkfoBRYfw3b531Mu8map1AkcszJTqoFW91VRA9fE0WgtiafO0FqJZ9DmIIFqy_vvy9F2YLAcSQKL2TbSWnO3uDmCtEmK9YWoRi2Dbn3"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-8 text-white">
+<h6 class="text-xl font-bold">The Literacy Sanctuary</h6>
+<p class="text-sm opacity-80">A student-designed quiet space for independent reading and reflection.</p>
+</div>
+</div>
+<!-- Environment Item 2 -->
+<div class="col-span-2 relative group overflow-hidden rounded-3xl h-64">
+<img alt="Collaboration Zone" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="a wide shot of a modern classroom with modular furniture arranged in clusters for student teamwork" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3TzqPUsen5iaQ5TccNRcKpNF9il3HkGOAkMAZuZ_RGFlbRzLD9C_ce_3c8DLwHZz-r0wGABya2W2bRtosMpfPUArg3bf8fyovUXm4I31Kc0j0tyKOJnwH3WHveBovpXr957Nc-M6ZbYIL1EJZJ2KRu-rryG1UovTcPe1frSwgmz1KyVkKkxtCdIU2z-GVpxGxp9KjOOMedkWIRHD_1PNRSbEBBT8NPgs-rGLqRr__qVXpB3swbG1gtW1NIiSnUJ0u3Ueb579wbDW9"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6 text-white">
+<h6 class="text-lg font-bold">Flexible Collaboration Zone</h6>
+<p class="text-xs opacity-80">Modular furniture configurations supporting varied grouping strategies.</p>
+</div>
+</div>
+<!-- Environment Item 3 -->
+<div class="col-span-1 relative group overflow-hidden rounded-3xl h-64">
+<img alt="Data Wall" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="a colorful classroom wall display showing student progress charts and growth mindset posters" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkAdDrCX2IcpGVmtFmHtWHWPQ1PdMCzm2Ziw806HLg0W-IvoV0QXdvVIdTU-iUFNmW-8-yF5bl2otcgbFxcCs3B6xIaIZRArv5F16vCt2UprM-kdG90D1_CqLeX19hixYC5KSDn1DInYU40s8Zwl4U4azRnOgPkz_nG36s6Uljen65hO0YNcCEPKWeFOFfKTs9aYOFLRQV9VhCtoAO4SZ2xFvnobZmbFlfDiPfjsGWMqDi-SBH9PCxghZhnH4Qz7k5CGFW2jO0Dkig"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-4 text-white">
+<h6 class="text-sm font-bold">Data &amp; Growth Wall</h6>
+</div>
+</div>
+<!-- Environment Item 4 -->
+<div class="col-span-1 relative group overflow-hidden rounded-3xl h-64">
+<img alt="Student Work Wall" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="a vibrant display board in a hallway showcasing diverse student artwork and written reflections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBm7_0IqTURj0_XByjPgheKIU9_FypISy7HdC2hNxI13XKZxQFe-Ph8h1i3B_PZM-maCWvywN4ZWWhPPd9wZNQxPUr1FQG7kzTKctQq1_eMFCnSvh1QymWHvTAwTOfckmRl7Mji0v7mc1MpGdVp7xWD7P5RK--Zny4YBNucQTqmC2CfYPRHmuIaHYVeJsuWnX5ENQGmkCgBQ6B-r3SU0jQNbC7PccERPGTYzZ9w55IAD7NpaQBwnfkcJtFr6GQQIOnQy_6ZmK53zrJn"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-4 text-white">
+<h6 class="text-sm font-bold">Artist's Promenade</h6>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Footer Grounding -->
+<footer class="mt-32 pt-12 pb-8 bg-surface-dim -mx-12 px-12 text-center">
+<div class="max-w-xl mx-auto space-y-4">
+<div class="w-12 h-12 bg-primary-fixed rounded-full flex items-center justify-center mx-auto mb-4">
+<span class="material-symbols-outlined text-primary">verified_user</span>
+</div>
+<h6 class="text-lg font-bold text-primary font-headline">Professional Standard Certification</h6>
+<p class="text-sm text-on-surface-variant font-body leading-relaxed"> All images and artifacts contained within this gallery are documented in accordance with institutional privacy protocols and the 2024 Performance Agreement Standards.</p>
+<div class="flex justify-center gap-8 pt-6 border-t border-outline-variant/30 mt-8">
+<div class="text-left">
+<p class="text-[10px] font-bold text-secondary uppercase tracking-widest">Last Updated</p>
+<p class="text-sm font-bold text-primary">May 14, 2024</p>
+</div>
+<div class="text-left">
+<p class="text-[10px] font-bold text-secondary uppercase tracking-widest">Total Artifacts</p>
+<p class="text-sm font-bold text-primary">148 Images</p>
+</div>
+<div class="text-left">
+<p class="text-[10px] font-bold text-secondary uppercase tracking-widest">Review Status</p>
+<p class="text-sm font-bold text-primary">Awaiting Verification</p>
+</div>
+</div>
+</div>
+</footer>
+</main>
+<!-- Contextual FAB (Shared Component Strategy) -->
+<button class="fixed bottom-8 right-8 w-16 h-16 bg-primary text-on-primary rounded-full shadow-2xl flex items-center justify-center hover:scale-105 active:scale-95 transition-all z-50">
+<span class="material-symbols-outlined text-3xl">add_a_photo</span>
+</button>
+</body></html>

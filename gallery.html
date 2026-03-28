@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html class="light" lang="th">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Gallery | PA Portfolio 2568</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: { "primary": "#004677", "secondary": "#745b00", "accent": "#fcd353", "surface": "#f8f9fe", "on-surface": "#191c20" },
+                    fontFamily: { "headline": ["Plus Jakarta Sans", "Sarabun"], "body": ["Sarabun", "sans-serif"] },
+                },
+            },
+        }
+    </script>
+    <style> body { font-family: 'Sarabun', sans-serif; } </style>
+</head>
+<body class="bg-surface text-on-surface">
+    <!-- SideNavBar (Shared) -->
+    <aside class="fixed left-0 top-0 h-full w-72 bg-white flex flex-col py-8 z-40 border-r border-slate-100 shadow-sm">
+        <div class="px-8 mb-12 flex items-center gap-4">
+            <div class="w-12 h-12 bg-primary rounded-2xl flex items-center justify-center text-white shadow-lg shadow-primary/20"><span class="material-symbols-outlined text-2xl">school</span></div>
+            <div><h2 class="text-sm font-black text-primary leading-none mb-1">PA PORTFOLIO</h2><p class="text-[10px] text-slate-400 font-bold uppercase tracking-widest">Year 2568</p></div>
+        </div>
+        <nav class="flex-1 px-4 space-y-2">
+            <a href="index.html" class="flex items-center gap-3 px-6 py-4 text-slate-500 hover:bg-slate-50 rounded-xl transition-all"><span class="material-symbols-outlined">dashboard</span><span>Dashboard</span></a>
+            <a href="pa_details.html" class="flex items-center gap-3 px-6 py-4 text-slate-500 hover:bg-slate-50 rounded-xl transition-all"><span class="material-symbols-outlined">description</span><span>PA Agreement</span></a>
+            <a href="outcomes.html" class="flex items-center gap-3 px-6 py-4 text-slate-500 hover:bg-slate-50 rounded-xl transition-all"><span class="material-symbols-outlined">analytics</span><span>Outcomes</span></a>
+            <a href="gallery.html" class="flex items-center gap-3 px-6 py-4 text-primary font-bold border-l-4 border-accent bg-blue-50/50 rounded-r-xl transition-all"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">collections_bookmark</span><span>Gallery</span></a>
+            <a href="documents.html" class="flex items-center gap-3 px-6 py-4 text-slate-500 hover:bg-slate-50 rounded-xl transition-all"><span class="material-symbols-outlined">folder_open</span><span>Documents</span></a>
+        </nav>
+    </aside>
+
+    <main class="ml-72 min-h-screen">
+        <header class="fixed top-0 right-0 left-72 z-30 bg-white/80 backdrop-blur-xl h-20 flex justify-between items-center px-12 border-b border-slate-100">
+            <h1 class="font-headline font-black text-primary text-2xl tracking-tight">คลังภาพหลักฐานเชิงประจักษ์ (Evidence References)</h1>
+        </header>
+
+        <div class="pt-32 px-16 pb-20 max-w-screen-2xl mx-auto space-y-16">
+            <section class="grid grid-cols-12 gap-10 h-[650px]">
+                <div class="col-span-8 relative group overflow-hidden rounded-[4rem] shadow-2xl">
+                    <img class="w-full h-full object-cover group-hover:scale-105 transition-all duration-1000" src="Learning_Activity_01.jpg" alt="Active Learning Classroom"/>
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent flex flex-col justify-end p-12">
+                        <span class="bg-accent text-primary text-[10px] font-black px-4 py-1 rounded-full w-fit mb-4">EVIDENCE REF: Learning_Activity_01.jpg</span>
+                        <h2 class="text-4xl font-black text-white font-headline leading-tight">การจัดการเรียนรู้เชิงรุก (Active Learning)</h2>
+                        <p class="text-sm text-white/80 mt-2">บรรยากาศการเรียนรู้ที่นักเรียนมีส่วนร่วมในการวางแผนและแก้ปัญหาจริง</p>
+                    </div>
+                </div>
+                <div class="col-span-4 grid grid-rows-2 gap-10">
+                    <div class="relative group overflow-hidden rounded-[3rem] shadow-lg border border-slate-100">
+                        <img class="w-full h-full object-cover" src="Group_Work_01.jpg" alt="Team Work Evidence"/>
+                        <div class="absolute bottom-6 left-6 bg-white/90 backdrop-blur-md p-3 rounded-2xl">
+                            <p class="text-[9px] font-black text-primary">FILE: Group_Work_01.jpg</p>
+                            <p class="text-xs font-bold">กระบวนการทำงานกลุ่ม</p>
+                        </div>
+                    </div>
+                    <div class="relative group overflow-hidden rounded-[3rem] shadow-lg border border-slate-100">
+                        <img class="w-full h-full object-cover" src="Learning_Activity_02.jpg" alt="Student Engagement"/>
+                        <div class="absolute bottom-6 left-6 bg-white/90 backdrop-blur-md p-3 rounded-2xl">
+                            <p class="text-[9px] font-black text-primary">FILE: Learning_Activity_02.jpg</p>
+                            <p class="text-xs font-bold">การลงมือปฏิบัติงานบ้าน</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Supplementary Images Section -->
+            <section class="grid grid-cols-4 gap-8">
+                <div class="bg-white p-4 rounded-[2.5rem] shadow-sm border border-slate-100 group">
+                    <div class="aspect-square rounded-3xl overflow-hidden mb-4">
+                        <img src="Group_Work_02.jpg" class="w-full h-full object-cover group-hover:scale-110 transition-all" alt="Presentation"/>
+                    </div>
+                    <p class="text-[9px] font-black text-slate-400 uppercase text-center tracking-widest">Ref: Group_Work_02.jpg</p>
+                    <p class="text-xs font-bold text-primary text-center mt-1">การนำเสนอหน้าชั้นเรียน</p>
+                </div>
+                <div class="bg-white p-4 rounded-[2.5rem] shadow-sm border border-slate-100 group">
+                    <div class="aspect-square rounded-3xl overflow-hidden mb-4">
+                        <img src="IMG_20250118_073848.jpg" class="w-full h-full object-cover group-hover:scale-110 transition-all" alt="Artifact 1"/>
+                    </div>
+                    <p class="text-[9px] font-black text-slate-400 uppercase text-center tracking-widest">Ref: IMG_...073848.jpg</p>
+                    <p class="text-xs font-bold text-primary text-center mt-1">บันทึกภาระงานผู้เรียน 1</p>
+                </div>
+                <div class="bg-white p-4 rounded-[2.5rem] shadow-sm border border-slate-100 group">
+                    <div class="aspect-square rounded-3xl overflow-hidden mb-4">
+                        <img src="IMG_20250118_073904.jpg" class="w-full h-full object-cover group-hover:scale-110 transition-all" alt="Artifact 2"/>
+                    </div>
+                    <p class="text-[9px] font-black text-slate-400 uppercase text-center tracking-widest">Ref: IMG_...073904.jpg</p>
+                    <p class="text-xs font-bold text-primary text-center mt-1">บันทึกภาระงานผู้เรียน 2</p>
+                </div>
+                <div class="bg-white p-4 rounded-[2.5rem] shadow-sm border border-slate-100 group">
+                    <div class="aspect-square rounded-3xl overflow-hidden mb-4">
+                        <img src="PA_Summary_2568.png" class="w-full h-full object-contain group-hover:scale-110 transition-all" alt="Summary Poster"/>
+                    </div>
+                    <p class="text-[9px] font-black text-slate-400 uppercase text-center tracking-widest">Ref: PA_Summary_2568.png</p>
+                    <p class="text-xs font-bold text-primary text-center mt-1">สรุปสารสนเทศภาพรวม</p>
+                </div>
+            </section>
+        </div>
+    </main>
+</body>
+</html>

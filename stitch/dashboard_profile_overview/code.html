@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Academic Curator - Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-bright": "#f8f9fe",
+                        "on-secondary-fixed": "#241a00",
+                        "on-surface-variant": "#414750",
+                        "inverse-surface": "#2e3135",
+                        "inverse-on-surface": "#f0f0f6",
+                        "tertiary-container": "#375c91",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#191c20",
+                        "tertiary-fixed-dim": "#a7c8ff",
+                        "on-tertiary-fixed-variant": "#1f477b",
+                        "on-tertiary-container": "#bed5ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "surface": "#f8f9fe",
+                        "primary-fixed-dim": "#9dcaff",
+                        "on-secondary-container": "#725a00",
+                        "secondary-container": "#fcd353",
+                        "on-primary-fixed-variant": "#00497c",
+                        "surface-variant": "#e1e2e8",
+                        "primary-container": "#1a5e97",
+                        "surface-dim": "#d9dadf",
+                        "secondary": "#745b00",
+                        "on-tertiary-fixed": "#001b3c",
+                        "on-primary-fixed": "#001d36",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#d5e3ff",
+                        "on-primary-container": "#b6d6ff",
+                        "error": "#ba1a1a",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#9dcaff",
+                        "outline-variant": "#c1c7d1",
+                        "surface-container-high": "#e7e8ed",
+                        "tertiary": "#1c4478",
+                        "secondary-fixed-dim": "#eac244",
+                        "on-secondary-fixed-variant": "#574400",
+                        "primary-fixed": "#d1e4ff",
+                        "on-background": "#191c20",
+                        "surface-tint": "#1f619b",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#edeef3",
+                        "background": "#f8f9fe",
+                        "surface-container-highest": "#e1e2e8",
+                        "primary": "#004677",
+                        "outline": "#727781",
+                        "surface-container-low": "#f2f3f9",
+                        "secondary-fixed": "#ffe089"
+                    },
+                    fontFamily: {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Public Sans"],
+                        "label": ["Public Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Public Sans', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-surface">
+<!-- SideNavBar (Authority: JSON & Design System) -->
+<aside class="fixed left-0 top-0 h-full w-72 bg-slate-100 dark:bg-slate-950 flex flex-col py-6 gap-2 z-40">
+<div class="px-6 mb-8">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined">school</span>
+</div>
+<div>
+<h2 class="text-lg font-black uppercase tracking-widest text-blue-900 dark:text-blue-100">Distinguished Archive</h2>
+<p class="text-xs font-medium text-slate-500">Professional Portfolio</p>
+</div>
+</div>
+</div>
+<nav class="flex-1 px-4 space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-blue-900 dark:text-blue-50 font-bold border-l-4 border-amber-400 bg-white dark:bg-slate-900 translate-x-1 duration-150" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 hover:bg-amber-50 dark:hover:bg-amber-900/10 transition-all" href="#">
+<span class="material-symbols-outlined">description</span>
+<span>PA Agreements</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 hover:bg-amber-50 dark:hover:bg-amber-900/10 transition-all" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span>Student Outcomes</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 hover:bg-amber-50 dark:hover:bg-amber-900/10 transition-all" href="#">
+<span class="material-symbols-outlined">collections_bookmark</span>
+<span>Evidence Gallery</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 hover:bg-amber-50 dark:hover:bg-amber-900/10 transition-all" href="#">
+<span class="material-symbols-outlined">folder_open</span>
+<span>Document Repository</span>
+</a>
+</nav>
+<div class="mt-auto px-6 space-y-4">
+<button class="w-full bg-primary text-on-primary py-3 px-4 rounded-md font-bold flex items-center justify-center gap-2 hover:shadow-[0_0_12px_rgba(0,70,119,0.3)] transition-all">
+<span class="material-symbols-outlined text-sm">send</span>
+                Submit for Review
+            </button>
+<div class="pt-4 border-t border-slate-200 dark:border-slate-800 space-y-1">
+<a class="flex items-center gap-3 px-4 py-2 text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">help</span>
+<span class="text-sm">Support</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 text-slate-500 hover:text-error transition-colors" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span class="text-sm">Sign Out</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content Shell -->
+<main class="ml-72 min-h-screen">
+<!-- TopAppBar (Authority: JSON) -->
+<header class="fixed top-0 right-0 left-72 z-50 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-md shadow-sm flex justify-between items-center px-8 h-16">
+<div class="flex items-center gap-4">
+<h1 class="text-xl font-bold tracking-tight text-blue-900 dark:text-blue-50">The Academic Curator</h1>
+</div>
+<div class="flex items-center gap-6">
+<div class="relative flex items-center bg-surface-container-low px-4 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-outline text-lg mr-2">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-48 font-body" placeholder="Search archive..." type="text"/>
+</div>
+<div class="flex items-center gap-4 text-slate-500">
+<span class="material-symbols-outlined cursor-pointer hover:text-blue-600 transition-colors">notifications</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-blue-600 transition-colors">settings</span>
+</div>
+<div class="flex items-center gap-3 pl-4 border-l border-slate-200 dark:border-slate-800">
+<div class="text-right">
+<p class="text-xs font-bold text-on-surface">Dr. Elena Vance</p>
+<p class="text-[10px] text-slate-500">Senior Fellow</p>
+</div>
+<img alt="Teacher Profile Avatar" class="w-10 h-10 rounded-full object-cover ring-2 ring-primary-fixed" data-alt="Professional portrait of a middle-aged female academic with glasses, smiling confidently in a library setting with soft focus books behind her" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuXgsVcHO--s8suR65vKUQ1slkQRFasdDytsxcfdDhRdF8jFpxIgC63rtbSdHxxynasCTDTFkXey3s1RFPnqVXNPZEthQlOigi6XA1iyWeGN8loNTQH-P1U1ZZpFQEvTMHoG4d0n2_uNIyq4-WtoYs606sS5neWgoB-tU8CDGGCYjKPECUYbEgkYsjFoNV27FFlclMp29WfwEdykiJyioq-Mfyu3rQEi4zUI3weVDgq3Gqx6evucdNwrBgeDccqnBRous3H47oOniA"/>
+</div>
+</div>
+</header>
+<!-- Dashboard Canvas -->
+<div class="pt-24 px-12 pb-12 bg-background space-y-12">
+<!-- Hero Section: Asymmetric & Dramatic -->
+<section class="grid grid-cols-12 gap-8 items-end">
+<div class="col-span-8">
+<span class="label-sm text-secondary font-bold tracking-widest uppercase mb-4 block">Academic Year 2023 / 24</span>
+<h2 class="text-primary text-[3.5rem] font-extrabold leading-tight -tracking-[0.03em]">
+                        The Distinguished <br/> <span class="text-secondary">Excellence</span> Portfolio
+                    </h2>
+</div>
+<div class="col-span-4 bg-surface-container-low p-6 rounded-xl relative overflow-hidden group">
+<div class="absolute -right-4 -bottom-4 text-primary opacity-5 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[8rem]" style="font-variation-settings: 'FILL' 1;">history_edu</span>
+</div>
+<p class="text-on-surface-variant text-sm font-medium mb-1">Portfolio Status</p>
+<div class="flex items-baseline gap-2 mb-4">
+<span class="text-4xl font-black text-primary">80%</span>
+<span class="text-sm text-on-surface-variant font-medium">Complete</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 80%"></div>
+</div>
+<p class="mt-4 text-[11px] text-on-surface-variant leading-relaxed">
+                        Completion targets reached for Professional Standards. Pending: Final Student Growth Assessment data.
+                    </p>
+</div>
+</section>
+<!-- Main Dashboard Grid (Bento Style) -->
+<section class="grid grid-cols-12 gap-6">
+<!-- Quick Actions / Evidence Cards -->
+<div class="col-span-7 grid grid-cols-2 gap-6">
+<div class="col-span-2 bg-surface-container-lowest p-8 rounded-xl shadow-sm border-l-4 border-primary relative">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="text-xl font-bold text-primary mb-1">Standard 01: Instructional Mastery</h3>
+<p class="text-on-surface-variant text-sm">Verified 12/15 evidence items</p>
+</div>
+<span class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Verified</span>
+</div>
+<div class="flex gap-3">
+<div class="w-16 h-16 bg-surface-container rounded-lg overflow-hidden shrink-0">
+<img class="w-full h-full object-cover opacity-80" data-alt="Close up of diverse college students working together in a modern classroom with laptops and notebook" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAq8bpzdenT0veO4r-bF1YlvSaIuFLMEG7gODlrYpwa1WKPsaJk8WAbj1LJyINEYFrOSp0dmsOyeIWYEIBeKRqBBj3FjTHgAmxxRS2Jwil31kILMtV4AyE8iOhYgZXAj3KUFfymKw86kaRl3da4ElerqsjgNMxooF2e4Gf4fiQqQA49XBr-4t5ID9_vg1kEwhOilVg3GIfDJN7yzL5ONM0TpZ3G9Jmgk9MWAx3NPBpunlA5J89GqKbKGVxav2JGfnCiEqbYH7G1bBai"/>
+</div>
+<div class="w-16 h-16 bg-surface-container rounded-lg overflow-hidden shrink-0">
+<img class="w-full h-full object-cover opacity-80" data-alt="Top down view of a teacher's desk with graded papers, a red pen, and a tablet showing a learning app" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD37zxSb62gDDsGcu_-u85qBW0rdnBoTxLEjh7lhlZE4_el0UmE_484VBi7IDORqq1_gGTAM2PGUI6pilyxk_HTCwdRHmKWkHm3731kF3D1Kuqsah-Dy46Y6A0H8qAPtlYqdEI6vzHsJG_FGqVccJRbM_3ZhXoCyE3QKRm_g4jEMEbPhRyXdhpmkkihKCN8dAP6P2rncpUDkB_cBBz8iGvWrituWAWRKecV4YggwJ9KBdSJWr4ETwKUn-zbHgJuh5zLCzANxmuuFu2R"/>
+</div>
+<div class="w-16 h-16 bg-surface-container-low border border-dashed border-outline-variant flex items-center justify-center text-primary cursor-pointer hover:bg-primary-fixed-dim transition-colors">
+<span class="material-symbols-outlined">add</span>
+</div>
+</div>
+<div class="mt-6 flex justify-end">
+<button class="text-primary font-bold text-sm flex items-center gap-1 hover:gap-2 transition-all">
+                                View Standard Details <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm border-l-4 border-secondary-fixed">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">trending_up</span>
+<h4 class="font-bold text-on-surface">Growth Overview</h4>
+</div>
+<p class="text-2xl font-black text-on-surface">+14.2%</p>
+<p class="text-xs text-on-surface-variant mb-4 italic">Average student performance lift</p>
+<div class="flex items-end gap-1 h-12">
+<div class="w-2 bg-primary/20 h-4 rounded-t-sm"></div>
+<div class="w-2 bg-primary/40 h-6 rounded-t-sm"></div>
+<div class="w-2 bg-primary/60 h-8 rounded-t-sm"></div>
+<div class="w-2 bg-primary/80 h-10 rounded-t-sm"></div>
+<div class="w-2 bg-primary h-12 rounded-t-sm"></div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm border-l-4 border-primary">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">verified</span>
+<h4 class="font-bold text-on-surface">Peer Reviews</h4>
+</div>
+<p class="text-2xl font-black text-on-surface">04</p>
+<p class="text-xs text-on-surface-variant mb-4">Positive commendations received</p>
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full bg-slate-200 border-2 border-surface-container-lowest"></div>
+<div class="w-8 h-8 rounded-full bg-slate-300 border-2 border-surface-container-lowest"></div>
+<div class="w-8 h-8 rounded-full bg-slate-400 border-2 border-surface-container-lowest"></div>
+</div>
+</div>
+</div>
+<!-- Right Sidebar Content: Deadlines & Activity -->
+<div class="col-span-5 space-y-6">
+<div class="bg-surface-container p-8 rounded-xl relative">
+<h3 class="text-lg font-bold text-on-surface mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-error">event</span>
+                            Upcoming Deadlines
+                        </h3>
+<div class="space-y-6">
+<div class="flex gap-4 group">
+<div class="shrink-0 text-center">
+<p class="text-[10px] uppercase font-bold text-on-surface-variant">Oct</p>
+<p class="text-xl font-black text-on-surface">12</p>
+</div>
+<div class="flex-1 pb-4 border-b border-outline-variant/30 group-last:border-0">
+<h4 class="font-bold text-sm text-on-surface">Q1 Narrative Submission</h4>
+<p class="text-xs text-on-surface-variant">Mandatory for senior fellows</p>
+</div>
+</div>
+<div class="flex gap-4 group">
+<div class="shrink-0 text-center">
+<p class="text-[10px] uppercase font-bold text-on-surface-variant">Oct</p>
+<p class="text-xl font-black text-on-surface">24</p>
+</div>
+<div class="flex-1 pb-4 border-b border-outline-variant/30 group-last:border-0">
+<h4 class="font-bold text-sm text-on-surface">Faculty Review Workshop</h4>
+<p class="text-xs text-on-surface-variant">Hall of Scholars • 2:00 PM</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-dim p-8 rounded-xl">
+<h3 class="text-sm font-bold text-primary uppercase tracking-[0.2em] mb-6">Recent Activity</h3>
+<div class="space-y-4">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-sm mt-1">cloud_done</span>
+<div>
+<p class="text-xs text-on-surface font-medium">Uploaded <span class="font-bold">"Seminar_Feedback.pdf"</span> to Evidence Gallery</p>
+<p class="text-[10px] text-on-surface-variant">2 hours ago</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-sm mt-1">edit_square</span>
+<div>
+<p class="text-xs text-on-surface font-medium">Modified PA Section 02 Narrative</p>
+<p class="text-[10px] text-on-surface-variant">Yesterday at 4:30 PM</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom Section: The Editorial "PA Showcase" pattern -->
+<section class="grid grid-cols-12 gap-12 bg-surface-container-low p-12 rounded-3xl">
+<div class="col-span-4">
+<h2 class="text-primary text-4xl font-extrabold -tracking-wider mb-4 leading-none">02<span class="text-secondary">.</span></h2>
+<h3 class="text-2xl font-bold text-on-surface mb-6">Student Outcomes &amp; Impact</h3>
+<p class="text-on-surface-variant leading-relaxed text-sm">
+                        Detailed analysis of the Year 11 Physics cohort. Evidence includes standardized test results, laboratory proficiency assessments, and qualitative student self-reflections.
+                    </p>
+<button class="mt-8 bg-on-secondary-fixed text-white px-6 py-3 rounded-md font-bold text-xs uppercase tracking-widest hover:bg-primary transition-colors">
+                        Explore Full Data
+                    </button>
+</div>
+<div class="col-span-8 relative">
+<div class="absolute -left-6 -top-6 w-full h-full bg-primary-fixed rounded-2xl"></div>
+<div class="relative bg-surface-container-lowest rounded-2xl shadow-xl p-8 overflow-hidden">
+<div class="grid grid-cols-3 gap-8">
+<div class="space-y-2">
+<p class="label-sm text-secondary font-bold tracking-tighter">Standard Metric</p>
+<p class="text-3xl font-black text-on-surface">A+</p>
+<p class="text-[10px] text-on-surface-variant uppercase">Exceeds Benchmark</p>
+</div>
+<div class="col-span-2">
+<div class="aspect-video bg-slate-100 rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Modern data visualization dashboard on a large screen showing complex bar charts and progress rings in shades of professional blue and amber" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5eVJ5Utwdp0oQ6a2R0q2Vh3ZaeINDGYxqmRYih9m1v2tSx13P7iN9LRTEK1romi6PjKsmCj_hWcGU6wy9YwCchMRfMYeYil_yce5d78KmFnk_sBYLqW8AORd6iG2XyRBh2PWk3Mvmt_PCAgwkwCfeMe_WszdwWz02k5gmrLRpJ0YuLkathIghnZzs2NqXplh3NTyF7tGxKPhrUj3Ls5CGLGs6FGqK-W-rYVccZYfvqTMJrKhASXLFU7opSBElanmWI2kM9iJ647k0"/>
+</div>
+</div>
+</div>
+<div class="mt-8 flex items-center justify-between border-t border-outline-variant/20 pt-6">
+<div class="flex items-center gap-4">
+<div class="flex flex-col">
+<span class="text-[10px] text-on-surface-variant uppercase font-bold">Primary Standard</span>
+<span class="text-sm font-medium text-on-surface">K-12 Learner Development</span>
+</div>
+<div class="flex flex-col border-l border-outline-variant/30 pl-4">
+<span class="text-[10px] text-on-surface-variant uppercase font-bold">Verification Date</span>
+<span class="text-sm font-medium text-on-surface">Sept 28, 2023</span>
+</div>
+</div>
+<div class="flex gap-2">
+<span class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full text-[10px] font-bold">Quantitative</span>
+<span class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full text-[10px] font-bold">Critical</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+</body></html>

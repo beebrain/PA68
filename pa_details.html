@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html class="light" lang="th">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>PA Agreement | PA Portfolio 2568</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: { "primary": "#004677", "secondary": "#745b00", "accent": "#fcd353", "surface": "#f8f9fe", "on-surface": "#191c20" },
+                    fontFamily: { "headline": ["Plus Jakarta Sans", "Sarabun"], "body": ["Sarabun", "sans-serif"] },
+                },
+            },
+        }
+    </script>
+    <style> body { font-family: 'Sarabun', sans-serif; } .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; } </style>
+</head>
+<body class="bg-surface text-on-surface">
+    <!-- SideNavBar (Shared) -->
+    <aside class="fixed left-0 top-0 h-full w-72 bg-white flex flex-col py-8 z-40 border-r border-slate-100 shadow-sm">
+        <div class="px-8 mb-12 flex items-center gap-4">
+            <div class="w-12 h-12 bg-primary rounded-2xl flex items-center justify-center text-white shadow-lg shadow-primary/20"><span class="material-symbols-outlined text-2xl">school</span></div>
+            <div><h2 class="text-sm font-black text-primary leading-none mb-1">PA PORTFOLIO</h2><p class="text-[10px] text-slate-400 font-bold uppercase tracking-widest">Year 2568</p></div>
+        </div>
+        <nav class="flex-1 px-4 space-y-2">
+            <a href="index.html" class="flex items-center gap-3 px-6 py-4 text-slate-500 hover:bg-slate-50 rounded-xl transition-all"><span class="material-symbols-outlined">dashboard</span><span>Dashboard</span></a>
+            <a href="pa_details.html" class="flex items-center gap-3 px-6 py-4 text-primary font-bold border-l-4 border-accent bg-blue-50/50 rounded-r-xl transition-all"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">description</span><span>PA Agreement</span></a>
+            <a href="outcomes.html" class="flex items-center gap-3 px-6 py-4 text-slate-500 hover:bg-slate-50 rounded-xl transition-all"><span class="material-symbols-outlined">analytics</span><span>Outcomes</span></a>
+            <a href="gallery.html" class="flex items-center gap-3 px-6 py-4 text-slate-500 hover:bg-slate-50 rounded-xl transition-all"><span class="material-symbols-outlined">collections_bookmark</span><span>Gallery</span></a>
+            <a href="documents.html" class="flex items-center gap-3 px-6 py-4 text-slate-500 hover:bg-slate-50 rounded-xl transition-all"><span class="material-symbols-outlined">folder_open</span><span>Documents</span></a>
+        </nav>
+    </aside>
+
+    <main class="ml-72 min-h-screen">
+        <header class="fixed top-0 right-0 left-72 z-30 bg-white/80 backdrop-blur-xl h-20 flex justify-between items-center px-12 border-b border-slate-100">
+            <h1 class="font-headline font-black text-primary text-2xl tracking-tight">Performance Agreement Details</h1>
+            <div class="flex items-center gap-4">
+                <div class="text-right"><p class="text-sm font-bold text-on-surface">นางสาวพอใจ</p><p class="text-[10px] text-slate-500 font-bold uppercase">ครูโรงเรียนเทศบาลท่าอิฐ</p></div>
+                <img class="w-12 h-12 rounded-full border-2 border-primary/10 object-cover shadow-sm" src="Porjai_Profile.jpg" onerror="this.src='https://ui-avatars.com/api/?name=Porjai&background=004677&color=fff'"/>
+            </div>
+        </header>
+
+        <div class="pt-32 px-16 pb-20 max-w-screen-2xl mx-auto space-y-24">
+            <!-- Content of PA Details (Challenge Issue etc.) -->
+            <section class="bg-primary text-white p-12 rounded-[4rem] shadow-2xl relative overflow-hidden">
+                <div class="absolute right-0 top-0 w-64 h-64 bg-accent opacity-10 rounded-full blur-3xl -mr-20 -mt-20"></div>
+                <div class="relative z-10 grid grid-cols-12 gap-12">
+                    <div class="col-span-4">
+                        <span class="bg-accent text-primary text-[10px] font-black px-4 py-1 rounded-full uppercase tracking-widest mb-6 inline-block">Challenge Issue 2568</span>
+                        <h3 class="text-4xl font-black font-headline leading-none mb-6">ประเด็นท้าทาย <br/><span class="text-accent">เพื่อพัฒนาผู้เรียน</span></h3>
+                        <p class="text-sm opacity-80 leading-relaxed">การแก้ปัญหาทักษะการปฏิบัติงานในวิชาการงานอาชีพ โดยใช้สื่อการสอนรูปแบบดิจิทัล (Digital Learning Resources)</p>
+                    </div>
+                    <div class="col-span-8 bg-white/10 backdrop-blur-md p-8 rounded-[3rem] border border-white/20">
+                        <div class="space-y-8">
+                            <div>
+                                <h4 class="text-accent font-bold mb-2 flex items-center gap-2"><span class="material-symbols-outlined">psychology</span> สภาพปัญหาและความเป็นมา</h4>
+                                <p class="text-xs opacity-90 leading-relaxed">นักเรียนชั้น ป.6 ขาดทักษะความคล่องตัวในการใช้วัสดุอุปกรณ์ และการออกแบบผลงานให้มีความคิดสร้างสรรค์ จึงได้ริเริ่มแนวทางการแก้ปัญหาด้วยกระบวนการ Active Learning ร่วมกับสื่อสาธิตออนไลน์</p>
+                            </div>
+                            <div class="grid grid-cols-2 gap-8">
+                                <div class="bg-white/5 p-4 rounded-2xl">
+                                    <h5 class="text-sm font-bold mb-1 text-accent">เป้าหมายเชิงปริมาณ</h5>
+                                    <p class="text-[11px] opacity-70 italic">นักเรียนร้อยละ 85 มีคะแนนการปฏิบัติงานในระดับ "ดี" ขึ้นไป</p>
+                                </div>
+                                <div class="bg-white/5 p-4 rounded-2xl">
+                                    <h5 class="text-sm font-bold mb-1 text-accent">เป้าหมายเชิงคุณภาพ</h5>
+                                    <p class="text-[11px] opacity-70 italic">นักเรียนสามารถสร้างสรรค์ชิ้นงานอาชีพที่นำไปประยุกต์ใช้ได้จริง</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pillar Grid -->
+            <section class="grid grid-cols-3 gap-10">
+                <div class="bg-white p-10 rounded-[3rem] shadow-sm border border-slate-50 border-t-8 border-t-primary">
+                    <h4 class="text-2xl font-black text-primary mb-4">ด้านที่ 1</h4>
+                    <p class="text-sm font-bold text-slate-700 mb-2">การจัดการเรียนรู้</p>
+                    <p class="text-xs text-slate-400 leading-relaxed">สร้างหลักสูตรและนวัตกรรมสื่อการสอนวิชาการงานอาชีพ ป.6</p>
+                </div>
+                <div class="bg-white p-10 rounded-[3rem] shadow-sm border border-slate-50 border-t-8 border-t-secondary">
+                    <h4 class="text-2xl font-black text-secondary mb-4">ด้านที่ 2</h4>
+                    <p class="text-sm font-bold text-slate-700 mb-2">การส่งเสริมสนับสนุน</p>
+                    <p class="text-xs text-slate-400 leading-relaxed">จัดทำข้อมูลสารสนเทศผู้เรียนและระบบดูแลช่วยเหลือ (SDQ)</p>
+                </div>
+                <div class="bg-white p-10 rounded-[3rem] shadow-sm border border-slate-50 border-t-8 border-t-accent">
+                    <h4 class="text-2xl font-black text-on-surface mb-4">ด้านที่ 3</h4>
+                    <p class="text-sm font-bold text-slate-700 mb-2">การพัฒนาตนเอง</p>
+                    <p class="text-xs text-slate-400 leading-relaxed">การพัฒนาวิชาชีพ (PLC) และการอบรมสัมมนาอย่างต่อเนื่อง</p>
+                </div>
+            </section>
+        </div>
+    </main>
+</body>
+</html>

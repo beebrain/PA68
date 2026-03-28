@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html class="light" lang="th">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>PA Portfolio 2568 | นางสาวพอใจ</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#004677",
+                        "secondary": "#745b00",
+                        "accent": "#fcd353",
+                        "surface": "#f8f9fe",
+                        "on-surface": "#191c20",
+                        "surface-container": "#edeef3",
+                    },
+                    fontFamily: {
+                        "headline": ["Plus Jakarta Sans", "Sarabun"],
+                        "body": ["Sarabun", "sans-serif"],
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body { font-family: 'Sarabun', sans-serif; }
+        h1, h2, h3, h4, .font-headline { font-family: 'Plus Jakarta Sans', 'Sarabun', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .active-fill { font-variation-settings: 'FILL' 1; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+
+    <!-- SideNavBar -->
+    <aside class="fixed left-0 top-0 h-full w-72 bg-slate-100 dark:bg-slate-950 flex flex-col py-6 gap-2 z-40 shadow-xl">
+        <div class="px-6 mb-8">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-white shadow-lg shadow-primary/20">
+                    <span class="material-symbols-outlined text-2xl">school</span>
+                </div>
+                <div>
+                    <h2 class="text-lg font-black uppercase tracking-tight text-primary leading-tight">PA PORTFOLIO</h2>
+                    <p class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Academic Year 2568</p>
+                </div>
+            </div>
+        </div>
+        
+        <nav class="flex-1 px-4 space-y-1">
+            <a href="#dashboard" class="flex items-center gap-3 px-4 py-3 text-primary font-bold border-l-4 border-accent bg-white shadow-sm translate-x-1 transition-all">
+                <span class="material-symbols-outlined active-fill">dashboard</span>
+                <span>แผงควบคุม (Dashboard)</span>
+            </a>
+            <a href="#agreement" class="flex items-center gap-3 px-4 py-3 text-slate-600 hover:bg-white/50 transition-all">
+                <span class="material-symbols-outlined">description</span>
+                <span>ข้อตกลง PA</span>
+            </a>
+            <a href="#outcomes" class="flex items-center gap-3 px-4 py-3 text-slate-600 hover:bg-white/50 transition-all">
+                <span class="material-symbols-outlined">analytics</span>
+                <span>ผลลัพธ์ผู้เรียน</span>
+            </a>
+            <a href="#evidence" class="flex items-center gap-3 px-4 py-3 text-slate-600 hover:bg-white/50 transition-all">
+                <span class="material-symbols-outlined">collections_bookmark</span>
+                <span>คลังหลักฐาน</span>
+            </a>
+            <a href="#documents" class="flex items-center gap-3 px-4 py-3 text-slate-600 hover:bg-white/50 transition-all">
+                <span class="material-symbols-outlined">folder_open</span>
+                <span>เอกสารอ้างอิง</span>
+            </a>
+        </nav>
+
+        <div class="mt-auto px-6 pt-6 border-t border-slate-200">
+            <div class="bg-primary/5 p-4 rounded-xl mb-6">
+                <p class="text-[10px] font-bold text-primary uppercase mb-1">สถานะการประเมิน</p>
+                <div class="flex items-center justify-between mb-2">
+                    <span class="text-sm font-bold">ดำเนินการครบถ้วน</span>
+                    <span class="text-xs font-black text-primary">100%</span>
+                </div>
+                <div class="w-full bg-slate-200 h-1.5 rounded-full overflow-hidden">
+                    <div class="bg-primary h-full w-full"></div>
+                </div>
+            </div>
+            <button class="w-full bg-primary text-white py-3 rounded-xl font-bold text-sm flex items-center justify-center gap-2 hover:bg-blue-900 transition-all shadow-lg shadow-primary/20">
+                <span class="material-symbols-outlined text-sm">print</span>
+                พิมพ์รายงานสรุป
+            </button>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="ml-72 min-h-screen">
+        <!-- TopBar -->
+        <header class="fixed top-0 right-0 left-72 z-30 bg-white/80 backdrop-blur-md border-b border-slate-100 h-16 flex justify-between items-center px-8">
+            <h1 class="font-headline font-extrabold text-primary text-xl tracking-tight">Thesaban Tha-it Academic Archive</h1>
+            <div class="flex items-center gap-6">
+                <div class="flex items-center gap-3 pl-4 border-l border-slate-200">
+                    <div class="text-right">
+                        <p class="text-sm font-bold text-on-surface leading-none">นางสาวพอใจ</p>
+                        <p class="text-[10px] text-slate-500 uppercase font-bold">ครูโรงเรียนเทศบาลท่าอิฐ</p>
+                    </div>
+                    <img alt="Teacher Profile" class="w-10 h-10 rounded-full border-2 border-primary/20 object-cover" src="Porjai_Profile.jpg"/>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dashboard Content -->
+        <div id="dashboard" class="pt-24 px-12 pb-12 space-y-12">
+            <!-- Hero Section -->
+            <section class="grid grid-cols-12 gap-8 items-end">
+                <div class="col-span-8">
+                    <span class="text-secondary font-bold tracking-widest uppercase mb-4 block text-sm">รอบการประเมิน ปีงบประมาณ 2568</span>
+                    <h2 class="text-primary text-[3.5rem] font-extrabold leading-tight -tracking-[0.03em] font-headline">
+                        แฟ้มสะสมงานอิเล็กทรอนิกส์ <br/> <span class="text-secondary">การพัฒนางานตามข้อตกลง (PA)</span>
+                    </h2>
+                    <p class="mt-6 text-slate-600 max-w-2xl text-lg">
+                        สรุปผลการปฏิบัติงานของ นางสาวพอใจ กลุ่มสาระการเรียนรู้การงานอาชีพ 
+                        โรงเรียนเทศบาลท่าอิฐ "Innovation for Excellence in Education"
+                    </p>
+                </div>
+                <div class="col-span-4">
+                    <div class="bg-white p-8 rounded-3xl shadow-xl border border-slate-100 relative overflow-hidden group">
+                        <div class="absolute -right-4 -bottom-4 text-primary opacity-5 group-hover:scale-110 transition-all duration-500">
+                            <span class="material-symbols-outlined text-[10rem] active-fill">history_edu</span>
+                        </div>
+                        <h3 class="text-primary font-black text-4xl mb-2">85%</h3>
+                        <p class="text-slate-500 font-bold text-sm uppercase tracking-widest mb-4">อัตราการผ่านเกณฑ์ของผู้เรียน</p>
+                        <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                            <div class="bg-accent h-full w-[85%]"></div>
+                        </div>
+                        <p class="mt-4 text-xs text-slate-400 italic leading-relaxed">
+                            วิเคราะห์จากผลสัมฤทธิ์ทางการเรียนวิชาการงานอาชีพ ป.6 ภาคเรียนที่ 1 ปีการศึกษา 2568
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Stats Grid -->
+            <section class="grid grid-cols-4 gap-6">
+                <div class="bg-primary text-white p-6 rounded-3xl shadow-lg shadow-primary/20 relative overflow-hidden group">
+                    <span class="material-symbols-outlined absolute right-4 top-4 text-4xl opacity-20">description</span>
+                    <p class="text-xs font-bold opacity-60 uppercase mb-1">เอกสารคำสั่ง</p>
+                    <h4 class="text-3xl font-black">16 รายการ</h4>
+                    <p class="mt-2 text-[10px] opacity-80">คำสั่งปฏิบัติหน้าที่และภารกิจพิเศษ ปี 2568</p>
+                </div>
+                <div class="bg-white p-6 rounded-3xl shadow-md border border-slate-100 relative overflow-hidden group">
+                    <span class="material-symbols-outlined absolute right-4 top-4 text-4xl text-secondary opacity-20">inventory_2</span>
+                    <p class="text-xs font-bold text-slate-500 uppercase mb-1">สื่อการสอน/นวัตกรรม</p>
+                    <h4 class="text-3xl font-black text-secondary">25+ ชิ้น</h4>
+                    <p class="mt-2 text-[10px] text-slate-400">แผนการจัดการเรียนรู้และสื่อดิจิทัล</p>
+                </div>
+                <div class="bg-white p-6 rounded-3xl shadow-md border border-slate-100 relative overflow-hidden group">
+                    <span class="material-symbols-outlined absolute right-4 top-4 text-4xl text-accent opacity-50">task_alt</span>
+                    <p class="text-xs font-bold text-slate-500 uppercase mb-1">ตัวชี้วัด PA 3 ด้าน</p>
+                    <h4 class="text-3xl font-black text-primary">15/15 ข้อ</h4>
+                    <p class="mt-2 text-[10px] text-slate-400">บรรลุตามข้อตกลงพัฒนางาน 100%</p>
+                </div>
+                <div class="bg-secondary text-white p-6 rounded-3xl shadow-lg shadow-secondary/20 relative overflow-hidden group">
+                    <span class="material-symbols-outlined absolute right-4 top-4 text-4xl opacity-20">groups</span>
+                    <p class="text-xs font-bold opacity-60 uppercase mb-1">Active Learning</p>
+                    <h4 class="text-3xl font-black">100%</h4>
+                    <p class="mt-2 text-[10px] opacity-80">รูปแบบการจัดการเรียนรู้เชิงรุกทุกหน่วย</p>
+                </div>
+            </section>
+
+            <!-- PA Details Section -->
+            <section id="agreement" class="pt-12">
+                <div class="flex items-center gap-4 mb-8">
+                    <h3 class="text-3xl font-bold text-primary font-headline">รายละเอียดข้อตกลงพัฒนางาน (PA)</h3>
+                    <div class="h-[1px] flex-1 bg-slate-200"></div>
+                </div>
+                <div class="grid grid-cols-3 gap-8">
+                    <!-- Pillar 1 -->
+                    <div class="bg-white p-8 rounded-3xl shadow-sm border-t-4 border-primary">
+                        <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6">
+                            <span class="material-symbols-outlined active-fill">menu_book</span>
+                        </div>
+                        <h4 class="text-xl font-bold text-primary mb-2">ด้านที่ 1 การจัดการเรียนรู้</h4>
+                        <p class="text-sm text-slate-500 leading-relaxed mb-6">สร้างและพัฒนาหลักสูตร ออกแบบการจัดการเรียนรู้ และสร้างนวัตกรรมสื่อการสอนวิชาการงานอาชีพ ป.6</p>
+                        <div class="flex items-center justify-between py-3 border-t border-slate-100">
+                            <span class="text-xs font-bold text-slate-400 uppercase">ตัวชี้วัดทั้งหมด</span>
+                            <span class="text-sm font-black text-primary">8 ข้อ</span>
+                        </div>
+                    </div>
+                    <!-- Pillar 2 -->
+                    <div class="bg-white p-8 rounded-3xl shadow-sm border-t-4 border-secondary">
+                        <div class="w-12 h-12 bg-secondary/10 rounded-xl flex items-center justify-center text-secondary mb-6">
+                            <span class="material-symbols-outlined active-fill">support_agent</span>
+                        </div>
+                        <h4 class="text-xl font-bold text-secondary mb-2">ด้านที่ 2 การส่งเสริมสนับสนุน</h4>
+                        <p class="text-sm text-slate-500 leading-relaxed mb-6">การจัดทำข้อมูลสารสนเทศผู้เรียน การดูแลช่วยเหลือ และงานธุรการชั้นเรียน ป.6/3</p>
+                        <div class="flex items-center justify-between py-3 border-t border-slate-100">
+                            <span class="text-xs font-bold text-slate-400 uppercase">ตัวชี้วัดทั้งหมด</span>
+                            <span class="text-sm font-black text-secondary">4 ข้อ</span>
+                        </div>
+                    </div>
+                    <!-- Pillar 3 -->
+                    <div class="bg-white p-8 rounded-3xl shadow-sm border-t-4 border-accent">
+                        <div class="w-12 h-12 bg-accent/10 rounded-xl flex items-center justify-center text-secondary mb-6">
+                            <span class="material-symbols-outlined active-fill">workspace_premium</span>
+                        </div>
+                        <h4 class="text-xl font-bold text-on-surface mb-2">ด้านที่ 3 การพัฒนาตนเอง</h4>
+                        <p class="text-sm text-slate-500 leading-relaxed mb-6">การพัฒนาวิชาชีพ (PLC) การอบรมสัมมนา และการนำความรู้มาพัฒนาการจัดการเรียนรู้</p>
+                        <div class="flex items-center justify-between py-3 border-t border-slate-100">
+                            <span class="text-xs font-bold text-slate-400 uppercase">ตัวชี้วัดทั้งหมด</span>
+                            <span class="text-sm font-black text-primary">3 ข้อ</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Evidence Gallery -->
+            <section id="evidence" class="pt-12">
+                <div class="flex justify-between items-end mb-8">
+                    <div>
+                        <h3 class="text-3xl font-bold text-primary font-headline">คลังภาพกิจกรรมและหลักฐาน (Evidence)</h3>
+                        <p class="text-slate-500 mt-2">ประมวลภาพกิจกรรมการเรียนรู้และการปฏิบัติงาน</p>
+                    </div>
+                    <button class="text-primary font-bold flex items-center gap-2 hover:underline transition-all">
+                        ดูทั้งหมด <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </button>
+                </div>
+                <div class="grid grid-cols-4 gap-6">
+                    <div class="col-span-2 row-span-2 relative group overflow-hidden rounded-3xl shadow-lg h-[450px]">
+                        <img alt="Activity Summary" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-700" src="PA_Summary_2568.png"/>
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent flex flex-col justify-end p-8 text-white">
+                            <span class="bg-accent text-primary text-[10px] font-black px-3 py-1 rounded-full w-fit mb-3 uppercase tracking-widest">Summary Report</span>
+                            <h5 class="text-2xl font-bold mb-1">สรุปผลการประเมินภาพรวม</h5>
+                            <p class="text-sm opacity-80 leading-relaxed">ข้อมูลสถิติและตัวชี้วัดความสำเร็จของข้อตกลง PA ปี 2568</p>
+                        </div>
+                    </div>
+                    <div class="relative group overflow-hidden rounded-3xl shadow-md aspect-square bg-slate-200">
+                        <img alt="Learning Activity" class="w-full h-full object-cover group-hover:scale-110 transition-all duration-500" src="Learning_Activity_01.jpg"/>
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <p class="text-white font-bold text-sm">กิจกรรมการเรียนรู้</p>
+                        </div>
+                    </div>
+                    <div class="relative group overflow-hidden rounded-3xl shadow-md aspect-square bg-slate-200">
+                        <img alt="Group Work" class="w-full h-full object-cover group-hover:scale-110 transition-all duration-500" src="Group_Work_01.jpg"/>
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <p class="text-white font-bold text-sm">การทำงานกลุ่ม</p>
+                        </div>
+                    </div>
+                    <div class="relative group overflow-hidden rounded-3xl shadow-md aspect-square bg-slate-200">
+                        <img alt="Learning Activity 2" class="w-full h-full object-cover group-hover:scale-110 transition-all duration-500" src="Learning_Activity_02.jpg"/>
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <p class="text-white font-bold text-sm">บรรยากาศในชั้นเรียน</p>
+                        </div>
+                    </div>
+                    <div class="relative group overflow-hidden rounded-3xl shadow-md aspect-square bg-slate-200">
+                        <img alt="Group Work 2" class="w-full h-full object-cover group-hover:scale-110 transition-all duration-500" src="Group_Work_02.jpg"/>
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <p class="text-white font-bold text-sm">การนำเสนอผลงาน</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Documents List -->
+            <section id="documents" class="pt-12 pb-20">
+                <div class="bg-surface-container rounded-[3rem] p-12">
+                    <div class="flex justify-between items-center mb-10">
+                        <h3 class="text-3xl font-bold text-primary font-headline">คลังเอกสารคำสั่งและเกียรติบัตร</h3>
+                        <div class="flex gap-4">
+                            <span class="bg-white px-4 py-2 rounded-xl text-xs font-bold text-primary shadow-sm">16 คำสั่ง</span>
+                            <span class="bg-white px-4 py-2 rounded-xl text-xs font-bold text-primary shadow-sm">25+ เอกสาร</span>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="bg-white p-6 rounded-2xl flex items-center justify-between group hover:shadow-lg transition-all border border-transparent hover:border-primary/20">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-red-50 text-red-600 rounded-xl flex items-center justify-center">
+                                    <span class="material-symbols-outlined">picture_as_pdf</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-primary">คำสั่งนิเทศกำกับติดตาม วPA</h5>
+                                    <p class="text-[10px] text-slate-400 uppercase font-bold">PDF • 1.2 MB</p>
+                                </div>
+                            </div>
+                            <button class="p-2 text-slate-300 group-hover:text-primary transition-colors">
+                                <span class="material-symbols-outlined">download</span>
+                            </button>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl flex items-center justify-between group hover:shadow-lg transition-all border border-transparent hover:border-primary/20">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-red-50 text-red-600 rounded-xl flex items-center justify-center">
+                                    <span class="material-symbols-outlined">picture_as_pdf</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-primary">แผนการจัดการเรียนรู้ PA 1</h5>
+                                    <p class="text-[10px] text-slate-400 uppercase font-bold">PDF • 3.5 MB</p>
+                                </div>
+                            </div>
+                            <button class="p-2 text-slate-300 group-hover:text-primary transition-colors">
+                                <span class="material-symbols-outlined">download</span>
+                            </button>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl flex items-center justify-between group hover:shadow-lg transition-all border border-transparent hover:border-primary/20">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center">
+                                    <span class="material-symbols-outlined">verified</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-primary">เกียรติบัตรการอบรมวิชาชีพ</h5>
+                                    <p class="text-[10px] text-slate-400 uppercase font-bold">PDF • 0.8 MB</p>
+                                </div>
+                            </div>
+                            <button class="p-2 text-slate-300 group-hover:text-primary transition-colors">
+                                <span class="material-symbols-outlined">visibility</span>
+                            </button>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl flex items-center justify-between group hover:shadow-lg transition-all border border-transparent hover:border-primary/20">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-green-50 text-green-600 rounded-xl flex items-center justify-center">
+                                    <span class="material-symbols-outlined">analytics</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-primary">รายงานผลสัมฤทธิ์ทางการเรียน</h5>
+                                    <p class="text-[10px] text-slate-400 uppercase font-bold">DOCX • 1.5 MB</p>
+                                </div>
+                            </div>
+                            <button class="p-2 text-slate-300 group-hover:text-primary transition-colors">
+                                <span class="material-symbols-outlined">visibility</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Footer -->
+        <footer class="bg-white py-12 px-12 border-t border-slate-100 flex justify-between items-center text-slate-400">
+            <p class="text-sm font-medium">© 2568 - นางสาวพอใจ โรงเรียนเทศบาลท่าอิฐ</p>
+            <div class="flex gap-6">
+                <span class="text-xs uppercase tracking-widest font-black">Digital Portfolio</span>
+                <span class="text-xs uppercase tracking-widest font-black">Performance Agreement</span>
+            </div>
+        </footer>
+    </main>
+
+    <!-- FAB -->
+    <button class="fixed bottom-8 right-8 w-16 h-16 bg-primary text-white rounded-full shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all z-50">
+        <span class="material-symbols-outlined text-3xl">add</span>
+    </button>
+
+</body>
+</html>
