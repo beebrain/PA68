@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Be+Vietnam+Pro:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "on-tertiary-fixed-variant": "#27438a",
+            "tertiary": "#415ba4",
+            "surface-container-highest": "#d5e5f1",
+            "surface-container-low": "#e9f5ff",
+            "tertiary-fixed": "#dbe1ff",
+            "tertiary-fixed-dim": "#b4c5ff",
+            "on-surface": "#0e1d26",
+            "on-primary-fixed-variant": "#574500",
+            "on-surface-variant": "#4d4635",
+            "secondary": "#745b00",
+            "surface-container": "#e0f0fd",
+            "primary-fixed": "#ffe088",
+            "on-error": "#ffffff",
+            "tertiary-container": "#97b0ff",
+            "on-secondary": "#ffffff",
+            "surface-container-lowest": "#ffffff",
+            "inverse-on-surface": "#e4f3ff",
+            "primary-container": "#d4af37",
+            "inverse-surface": "#23323c",
+            "on-primary-container": "#554300",
+            "inverse-primary": "#e9c349",
+            "on-secondary-container": "#735a00",
+            "on-background": "#0e1d26",
+            "surface-bright": "#f5faff",
+            "secondary-fixed": "#ffe08b",
+            "primary": "#735c00",
+            "secondary-container": "#fcd358",
+            "surface-variant": "#d5e5f1",
+            "on-error-container": "#93000a",
+            "on-primary": "#ffffff",
+            "secondary-fixed-dim": "#eac249",
+            "surface-dim": "#ccdce9",
+            "outline": "#7f7663",
+            "surface": "#f5faff",
+            "on-tertiary-container": "#254188",
+            "background": "#f5faff",
+            "surface-tint": "#735c00",
+            "on-tertiary": "#ffffff",
+            "on-secondary-fixed-variant": "#584400",
+            "primary-fixed-dim": "#e9c349",
+            "on-secondary-fixed": "#241a00",
+            "surface-container-high": "#daeaf7",
+            "on-primary-fixed": "#241a00",
+            "error-container": "#ffdad6",
+            "outline-variant": "#d0c5af",
+            "error": "#ba1a1a",
+            "on-tertiary-fixed": "#00174b"
+          },
+          fontFamily: {
+            "headline": ["Noto Serif"],
+            "body": ["Be Vietnam Pro"],
+            "label": ["Be Vietnam Pro"]
+          },
+          borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .brushed-gold {
+      background: linear-gradient(135deg, #735C00 0%, #D4AF37 100%);
+    }
+  </style>
+</head>
+<body class="bg-background font-body text-on-surface">
+<!-- Shared Component: TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-serif font-bold tracking-tighter text-[#735C00] dark:text-[#D4AF37]">
+        Academic Curator
+      </div>
+<!-- Desktop Navigation -->
+<div class="hidden md:flex space-x-8 items-center">
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-[#735C00] hover:text-[#D4AF37] transition-colors duration-300" href="#">Home</a>
+<a class="text-[#735C00] dark:text-[#D4AF37] border-b-2 border-[#D4AF37] pb-1 font-bold transition-colors duration-300" href="#">Activities</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-[#735C00] hover:text-[#D4AF37] transition-colors duration-300" href="#">Certificates</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-[#735C00] hover:text-[#D4AF37] transition-colors duration-300" href="#">Gallery</a>
+<button class="brushed-gold text-on-primary px-6 py-2 rounded-md font-medium scale-95 duration-200 hover:scale-100 shadow-md">
+          Contact
+        </button>
+</div>
+<!-- Mobile Menu Toggle (Simplified) -->
+<div class="md:hidden">
+<span class="material-symbols-outlined text-primary text-3xl">menu</span>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-6 md:px-12 max-w-7xl mx-auto">
+<!-- Hero Header Section -->
+<header class="mb-16">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8">
+<div class="max-w-2xl">
+<span class="font-label text-xs tracking-[0.2em] text-primary font-bold uppercase mb-4 block">Professional Portfolio</span>
+<h1 class="font-headline text-5xl md:text-6xl text-on-surface leading-tight tracking-tight mb-6">
+            Pedagogical <span class="italic text-primary">Activities</span> &amp; Engagements
+          </h1>
+<p class="text-lg text-slate-600 leading-relaxed max-w-xl">
+            A curated record of professional development, teaching innovations, and community leadership aligned with Performance Agreement (PA) standards.
+          </p>
+</div>
+<div class="flex flex-col items-end">
+<div class="w-24 h-24 rounded-full border-4 border-primary-container flex items-center justify-center mb-2">
+<span class="font-headline text-2xl font-bold text-primary">84%</span>
+</div>
+<span class="font-label text-[10px] tracking-widest text-slate-500 uppercase">Annual PA Goal Progress</span>
+</div>
+</div>
+</header>
+<!-- Filter Bar (Glassmorphism inspired) -->
+<section class="mb-12 sticky top-24 z-40">
+<div class="bg-surface-container-low/90 backdrop-blur-md p-2 rounded-xl flex flex-wrap items-center gap-4 border border-outline-variant/20 shadow-sm">
+<div class="px-4 py-2 text-primary font-bold border-r border-outline-variant/30 mr-2">
+<span class="material-symbols-outlined align-middle mr-2">filter_list</span>
+<span class="text-sm uppercase tracking-wider">Filters</span>
+</div>
+<!-- Category Filters -->
+<div class="flex flex-wrap gap-2">
+<button class="px-4 py-2 bg-primary text-on-primary rounded-lg text-sm font-medium">All Activities</button>
+<button class="px-4 py-2 bg-surface-container-lowest text-slate-600 hover:bg-surface-container-high transition-all rounded-lg text-sm font-medium">Professional Development</button>
+<button class="px-4 py-2 bg-surface-container-lowest text-slate-600 hover:bg-surface-container-high transition-all rounded-lg text-sm font-medium">Student Support</button>
+<button class="px-4 py-2 bg-surface-container-lowest text-slate-600 hover:bg-surface-container-high transition-all rounded-lg text-sm font-medium">Community Service</button>
+</div>
+<div class="ml-auto flex items-center gap-4 px-4">
+<select class="bg-transparent border-none text-sm font-medium text-slate-600 focus:ring-0 cursor-pointer">
+<option>Academic Year 2024</option>
+<option>Academic Year 2023</option>
+<option>Academic Year 2022</option>
+</select>
+</div>
+</div>
+</section>
+<!-- Activities Bento Grid -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Featured Activity (Large Card) -->
+<div class="md:col-span-8 group">
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm transition-all duration-500 hover:shadow-xl flex flex-col md:flex-row h-full">
+<div class="md:w-1/2 relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Modern bright classroom with collaborative seating and digital whiteboards, warm evening sun streaming through windows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCI9cVC823Z42wALtTfgy4DUvY5m60djy3yiugzH8hk3v6mtBaFpf4enfQhBpnA-WwnPLEYCqquPz2SMf516nf1LhvNbj-yw3G0Ze72ZvaNixqM4_oSC--xzg9m8uyiP7ylMLTdxGVAue3epw8GeOwaLxiEczZsOF8JT6Wo5jZTp6tCRcUaaDFosIYSNu4WmpW0bAJYZgxk5In6n9znOvt54SXnKdxgfwXoCJvWF8axnLjkkgLFTxh1BhYbc2X65wFn0qi4Z9panuY"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary/90 backdrop-blur-sm text-on-primary text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Teaching Innovation</span>
+</div>
+</div>
+<div class="md:w-1/2 p-8 flex flex-col justify-between">
+<div>
+<div class="text-primary font-medium text-sm mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+                March 12, 2024
+              </div>
+<h3 class="font-headline text-2xl mb-4 text-on-surface group-hover:text-primary transition-colors">Digital Literacy Integration in STEM Curriculum</h3>
+<p class="text-slate-600 leading-relaxed mb-6">
+                Redesigning the grade 10 science module to incorporate data visualization tools and AI-assisted research methodologies, fostering 21st-century critical thinking skills.
+              </p>
+</div>
+<div class="flex items-center justify-between">
+<button class="text-primary font-bold text-sm uppercase tracking-wider flex items-center gap-2 group/btn">
+                Read Narrative
+                <span class="material-symbols-outlined transition-transform group-hover/btn:translate-x-1">arrow_forward</span>
+</button>
+<span class="material-symbols-outlined text-slate-300 text-3xl">psychology</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Small Activity Card 1 -->
+<div class="md:col-span-4 group">
+<div class="bg-surface-container-low rounded-xl p-8 flex flex-col h-full border border-outline-variant/10 transition-all hover:bg-surface-container-high">
+<div class="flex justify-between items-start mb-6">
+<div class="w-12 h-12 bg-primary-container/20 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Community</span>
+</div>
+<h3 class="font-headline text-xl mb-4 leading-snug">Rural Education Mentorship Program</h3>
+<p class="text-sm text-slate-600 mb-8 flex-grow">
+            Providing weekly online coaching sessions for underprivileged students in remote provinces, focusing on English proficiency and scholarship applications.
+          </p>
+<div class="pt-6 border-t border-outline-variant/20 flex justify-between items-center">
+<span class="text-xs font-medium text-slate-400">Feb 2024</span>
+<button class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary shadow-sm hover:scale-110 duration-200">
+<span class="material-symbols-outlined">image</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Small Activity Card 2 -->
+<div class="md:col-span-4 group">
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm transition-all hover:shadow-lg h-full border border-outline-variant/10">
+<div class="h-48 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close-up of a teacher speaking at a conference podium with professional lighting and blurred audience background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTBW1pMs-XtBzGT1zC8IuHvFBQwg7loe4E-y_nikifNOwi5pl-jdGLCGxQPCIERCrEgknERaHFzKYYlwpLjy1J-qQScwdGh_l9NteAUSmI7s9DELYhy2eO0dopgRiEiVoToEz5UCni1l5v2z6snw6QignP7wSaqCzPjOiPRcXmQx3eCS-SOVEVG_6gldauOxw9Spquk7b24FMBCq855sbAvPD2myMuKNj3QbSjhXulELHO4KvqwsWw2SaCNvhFWloBu0Ke2-RYL_I"/>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 mb-3">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="text-[10px] font-bold text-primary uppercase tracking-widest">Professional Development</span>
+</div>
+<h3 class="font-headline text-lg mb-4">International Education Symposium Presentation</h3>
+<p class="text-sm text-slate-600 mb-6 line-clamp-2">
+              Presented a research paper on "Adaptive Learning Environments" at the 2024 EDU-Summit.
+            </p>
+<button class="text-primary text-xs font-bold uppercase tracking-widest border-b border-primary/30 pb-1 hover:border-primary transition-all">View Certificate</button>
+</div>
+</div>
+</div>
+<!-- Wide Activity Card -->
+<div class="md:col-span-8 group">
+<div class="bg-surface-container-low rounded-xl p-8 flex flex-col md:flex-row gap-8 items-center border border-outline-variant/10 transition-all hover:border-primary/20">
+<div class="flex-grow">
+<div class="inline-block px-3 py-1 rounded bg-secondary-container/30 text-secondary text-[10px] font-bold uppercase tracking-widest mb-4">
+              Student Support
+            </div>
+<h3 class="font-headline text-2xl mb-4">Wellness &amp; Mindfulness Student Workshop</h3>
+<p class="text-slate-600 leading-relaxed mb-6">
+              A 4-week program designed to help final-year students manage exam-related stress through guided meditation and time-management frameworks. Impact assessment showed a 30% reduction in self-reported anxiety.
+            </p>
+<div class="flex gap-4">
+<button class="brushed-gold text-on-primary text-xs font-bold px-6 py-2 rounded uppercase tracking-widest shadow-sm">View Photos</button>
+<button class="bg-white text-primary text-xs font-bold px-6 py-2 rounded uppercase tracking-widest border border-primary/20 hover:bg-primary/5">Impact Report</button>
+</div>
+</div>
+<div class="flex-shrink-0 grid grid-cols-2 gap-2">
+<div class="w-24 h-24 rounded-lg bg-white p-1 shadow-sm">
+<img class="w-full h-full object-cover rounded" data-alt="Small group of students sitting in a circle on grass during a sunny afternoon workshop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvt8P-XgKcRqGdSZJBeBHKZSzb8X8CBYt4_KuO9M-LaECIfquKfyeNBD1JRoMAGDismLlO22HemWuy1OdtkyrEavg7Ca1buD8wS8wFb0g6MSVwTR1y1aeKeh8mi7Ri7Yoqh52proMoSnePJ6tb5Fkfvyoqwm9IRXqnqdJjNFBU9EmnbzMdUiBWG3oYBl5N4bdBMLB6HM0yLEA1qp2ENB39IeP4TKUQMp2_VeCkP2SEdhvcMk_nxU6EsCqm-_dakQupQnN6Zb4hZjU"/>
+</div>
+<div class="w-24 h-24 rounded-lg bg-white p-1 shadow-sm">
+<img class="w-full h-full object-cover rounded" data-alt="Hands of students holding colorful journals during a creative writing session" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqNNGC6gLV8htK01HLsL0U4SagMB1bFuHUohqkU8kTbpnnC3ESJe7SkRf1VZPklrlJuzo7rq77kiRvUy0SZ5GynozPvuNayvWgEQHsmwGHnDFBHxcr2veURqZ7ntn2sLS3FQGPclEpsjXxgZdTwSIIgWWk9SBzFYPQLqunFWzHTxHDtRG9CViy9VllgnMwbn25zeeNjCMVCa7RdYkarH4s46838oeuNZervbUct_q0aRa834DIK7p9Pm_on5mzW6MxKM3zgh9KYow"/>
+</div>
+<div class="w-24 h-24 rounded-lg bg-white p-1 shadow-sm">
+<img class="w-full h-full object-cover rounded" data-alt="Professional workshop setting with charts and colorful sticky notes on a glass wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoKF0pI8P43jmzZWhUWSsuUNCtwp993WXNP4hytlnuTQyBsC_AzhC_DvSDb4ioPYybK5yGlsi9u6kMBb0rEta9yjHd5NlZGTTbZzpz8i9nrDiQyAYHynhx_yZBR14sCPTbFGVHQ5N13B-QLW7s--zthf8pPOIYtlDOwMZD47dnNEbwmC1BNpDObVYGpHRJpdl-YTLQGz9Q_YIBXlUz8ug8vupn50_Hsf8Vo95MGQdakt6ob_ASf1kSZXqzqmHTY3w4WjILPsXAIwM"/>
+</div>
+<div class="w-24 h-24 rounded-lg bg-primary flex flex-col items-center justify-center text-on-primary">
+<span class="text-lg font-bold">12+</span>
+<span class="text-[8px] uppercase tracking-tighter">Images</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Pagination or Load More -->
+<div class="mt-20 flex justify-center">
+<button class="flex items-center gap-3 px-8 py-4 rounded-full bg-white border border-outline-variant/30 text-primary font-bold uppercase tracking-[0.15em] text-sm hover:shadow-lg transition-all active:scale-95">
+<span class="material-symbols-outlined">autorenew</span>
+        Load Previous Activities
+      </button>
+</div>
+</main>
+<!-- Shared Component: Footer -->
+<footer class="bg-[#e9f5ff] dark:bg-slate-950 w-full py-12 border-t border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-12 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex flex-col items-center md:items-start gap-2">
+<div class="font-serif text-lg font-bold text-[#735C00]">Academic Curator</div>
+<div class="font-sans text-sm tracking-wide text-slate-600 dark:text-slate-400">© 2024 Academic Curator. All Rights Reserved.</div>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-slate-500 hover:text-[#735C00] font-sans text-sm tracking-wide hover:underline transition-all opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="text-slate-500 hover:text-[#735C00] font-sans text-sm tracking-wide hover:underline transition-all opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="text-slate-500 hover:text-[#735C00] font-sans text-sm tracking-wide hover:underline transition-all opacity-80 hover:opacity-100" href="#">Professional Standards</a>
+</div>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-white dark:bg-slate-900 flex items-center justify-center text-primary shadow-sm hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined text-xl">language</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white dark:bg-slate-900 flex items-center justify-center text-primary shadow-sm hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined text-xl">mail</span>
+</a>
+</div>
+</div>
+</footer>
+<!-- Floating Action Button (FAB) - Suppression Logic Applied: Only visible if primary action is needed -->
+<button class="fixed bottom-8 right-8 w-16 h-16 brushed-gold text-on-primary rounded-full shadow-2xl flex items-center justify-center scale-95 hover:scale-100 transition-all z-50">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</body></html>

@@ -3,119 +3,241 @@
 <head>
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <title>Outcomes | PA Portfolio 2568</title>
+    <title>Academic Curator | ผลลัพธ์ผู้เรียน - นางสาวพอใจ</title>
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet"/>
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
     <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: { "primary": "#004677", "secondary": "#745b00", "accent": "#fcd353", "surface": "#f8f9fe", "on-surface": "#191c20" },
-                    fontFamily: { "headline": ["Plus Jakarta Sans", "Sarabun"], "body": ["Sarabun", "sans-serif"] },
-                },
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed-variant": "#27438a",
+              "tertiary": "#415ba4",
+              "surface-container-highest": "#d5e5f1",
+              "surface-container-low": "#e9f5ff",
+              "tertiary-fixed": "#dbe1ff",
+              "tertiary-fixed-dim": "#b4c5ff",
+              "on-surface": "#0e1d26",
+              "on-primary-fixed-variant": "#574500",
+              "on-surface-variant": "#4d4635",
+              "secondary": "#745b00",
+              "surface-container": "#e0f0fd",
+              "primary-fixed": "#ffe088",
+              "on-error": "#ffffff",
+              "tertiary-container": "#97b0ff",
+              "on-secondary": "#ffffff",
+              "surface-container-lowest": "#ffffff",
+              "inverse-on-surface": "#e4f3ff",
+              "primary-container": "#d4af37",
+              "inverse-surface": "#23323c",
+              "on-primary-container": "#554300",
+              "inverse-primary": "#e9c349",
+              "on-background": "#0e1d26",
+              "surface-bright": "#f5faff",
+              "secondary-fixed": "#ffe08b",
+              "primary": "#735c00",
+              "secondary-container": "#fcd358",
+              "surface-variant": "#d5e5f1",
+              "on-error-container": "#93000a",
+              "on-primary": "#ffffff",
+              "secondary-fixed-dim": "#eac249",
+              "surface-dim": "#ccdce9",
+              "outline": "#7f7663",
+              "surface": "#f5faff",
+              "on-tertiary-container": "#254188",
+              "background": "#f5faff",
+              "surface-tint": "#735c00",
+              "on-tertiary": "#ffffff",
+              "on-secondary-fixed-variant": "#584400",
+              "primary-fixed-dim": "#e9c349",
+              "on-secondary-fixed": "#241a00",
+              "surface-container-high": "#daeaf7",
+              "on-primary-fixed": "#241a00",
+              "error-container": "#ffdad6",
+              "outline-variant": "#d0c5af",
+              "error": "#ba1a1a",
+              "on-tertiary-fixed": "#00174b"
             },
-        }
+            fontFamily: {
+              "headline": ["Noto Serif", "Sarabun", "serif"],
+              "body": ["Be Vietnam Pro", "Sarabun", "sans-serif"],
+              "label": ["Be Vietnam Pro", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
     </script>
-    <style> body { font-family: 'Sarabun', sans-serif; } .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; } </style>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            vertical-align: middle;
+        }
+        .brushed-gold {
+            background: linear-gradient(135deg, #735C00 0%, #D4AF37 100%);
+        }
+    </style>
 </head>
-<body class="bg-surface text-on-surface">
-    <aside class="fixed left-0 top-0 h-full w-72 bg-white flex flex-col py-8 z-40 border-r border-slate-100 shadow-sm">
-        <div class="px-8 mb-12 flex items-center gap-4">
-            <div class="w-12 h-12 bg-primary rounded-2xl flex items-center justify-center text-white shadow-lg shadow-primary/20"><span class="material-symbols-outlined text-2xl">school</span></div>
-            <div><h2 class="text-sm font-black text-primary leading-none mb-1">PA PORTFOLIO</h2><p class="text-[10px] text-slate-400 font-bold uppercase tracking-widest">Year 2568</p></div>
-        </div>
-        <nav class="flex-1 px-4 space-y-2">
-            <a href="index.html" class="flex items-center gap-3 px-6 py-4 text-slate-500 hover:bg-slate-50 rounded-xl transition-all"><span class="material-symbols-outlined">dashboard</span><span>Dashboard</span></a>
-            <a href="pa_details.html" class="flex items-center gap-3 px-6 py-4 text-slate-500 hover:bg-slate-50 rounded-xl transition-all"><span class="material-symbols-outlined">description</span><span>PA Agreement</span></a>
-            <a href="outcomes.html" class="flex items-center gap-3 px-6 py-4 text-primary font-bold border-l-4 border-accent bg-blue-50/50 rounded-r-xl transition-all"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">analytics</span><span>Outcomes</span></a>
-            <a href="gallery.html" class="flex items-center gap-3 px-6 py-4 text-slate-500 hover:bg-slate-50 rounded-xl transition-all"><span class="material-symbols-outlined">collections_bookmark</span><span>Gallery</span></a>
-            <a href="documents.html" class="flex items-center gap-3 px-6 py-4 text-slate-500 hover:bg-slate-50 rounded-xl transition-all"><span class="material-symbols-outlined">folder_open</span><span>Documents</span></a>
-        </nav>
-    </aside>
-
-    <main class="ml-72 min-h-screen">
-        <header class="fixed top-0 right-0 left-72 z-30 bg-white/80 backdrop-blur-xl h-20 flex justify-between items-center px-12 border-b border-slate-100">
-            <h1 class="font-headline font-black text-primary text-2xl tracking-tight">การวิเคราะห์ผลลัพธ์ผู้เรียน</h1>
-        </header>
-
-        <div class="pt-32 px-16 pb-20 max-w-screen-2xl mx-auto space-y-16">
-            <!-- Data Integrity Check Section -->
-            <section class="bg-white p-12 rounded-[3.5rem] shadow-sm border border-slate-50">
-                <div class="flex justify-between items-start mb-12">
-                    <div>
-                        <h3 class="text-3xl font-black text-primary font-headline">สถิติผลสัมฤทธิ์ทางการเรียน 2568</h3>
-                        <p class="text-sm text-slate-400 mt-2 flex items-center gap-2">
-                            <span class="material-symbols-outlined text-sm">verified</span> อ้างอิงไฟล์ข้อมูลจริง: PA_Summary_2568.png และ generate_summary.py
-                        </p>
-                    </div>
-                </div>
-
-                <div class="grid grid-cols-12 gap-16 items-center">
-                    <div class="col-span-5 relative group">
-                        <img src="PA_Summary_2568.png" class="w-full rounded-[2.5rem] shadow-2xl border border-slate-100" alt="Source Data Overview"/>
-                        <div class="absolute -bottom-4 -right-4 bg-primary text-white p-4 rounded-2xl shadow-xl">
-                            <p class="text-[10px] font-black uppercase tracking-widest opacity-60">Verified Source</p>
-                            <p class="text-sm font-bold">Data Summary Visualization</p>
-                        </div>
-                    </div>
-                    <div class="col-span-7 space-y-10">
-                        <div class="grid grid-cols-2 gap-8">
-                            <div class="bg-slate-50 p-8 rounded-[2rem]">
-                                <p class="text-[10px] font-black text-slate-400 uppercase tracking-widest mb-2">Success Rate</p>
-                                <p class="text-5xl font-black text-primary">85%</p>
-                                <p class="text-xs text-slate-500 mt-2 font-medium">ร้อยละของผู้เรียนที่มีผลการเรียนผ่านเกณฑ์</p>
-                            </div>
-                            <div class="bg-slate-50 p-8 rounded-[2rem]">
-                                <p class="text-[10px] font-black text-slate-400 uppercase tracking-widest mb-2">Participation</p>
-                                <p class="text-5xl font-black text-secondary">100%</p>
-                                <p class="text-xs text-slate-500 mt-2 font-medium">การเข้าถึงกิจกรรม Active Learning</p>
-                            </div>
-                        </div>
-                        <div class="bg-primary/5 p-8 rounded-[2.5rem] border border-primary/10">
-                            <h4 class="font-bold text-primary mb-4 flex items-center gap-2">
-                                <span class="material-symbols-outlined">folder_open</span> เอกสารประกอบการวิเคราะห์สถิติ
-                            </h4>
-                            <ul class="space-y-3">
-                                <li class="flex items-center justify-between bg-white p-3 rounded-xl border border-slate-100">
-                                    <span class="text-xs font-medium">1. แบบฟอร์มรายงานผลการเรียน ปถ 05 (วิชาการงานอาชีพ ป.6)</span>
-                                    <span class="text-[10px] font-black text-primary uppercase">DOCX Verified</span>
-                                </li>
-                                <li class="flex items-center justify-between bg-white p-3 rounded-xl border border-slate-100">
-                                    <span class="text-xs font-medium">2. ผลประเมินพฤติกรรมผู้เรียน SDQ (ชั้น ป.6/3)</span>
-                                    <span class="text-[10px] font-black text-primary uppercase">XLSX Verified</span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Evidence Reference Section -->
-            <section class="grid grid-cols-2 gap-10">
-                <div class="bg-white p-10 rounded-[3rem] shadow-sm border border-slate-50">
-                    <h4 class="text-xl font-bold text-primary mb-6 flex items-center gap-2">
-                        <span class="material-symbols-outlined">group</span> ข้อมูลผู้เรียนรายห้อง (Source: SDQ)
-                    </h4>
-                    <p class="text-sm text-slate-500 leading-relaxed mb-6">จากการวิเคราะห์ไฟล์ <b>"ประเมิน SDQ 2568 ป.6ห้อง3.xlsx"</b> ข้อมูลพื้นฐานนักเรียนได้รับการสรุปและบันทึกลงในระบบสารสนเทศของโรงเรียนเรียบร้อยแล้ว</p>
-                    <div class="flex gap-4">
-                        <div class="bg-slate-50 px-4 py-2 rounded-xl text-[10px] font-bold text-primary tracking-widest">FILE REF: P.6/3 SDQ</div>
-                        <div class="bg-slate-50 px-4 py-2 rounded-xl text-[10px] font-bold text-primary tracking-widest">STATUS: COMPLETE</div>
-                    </div>
-                </div>
-                <div class="bg-white p-10 rounded-[3rem] shadow-sm border border-slate-50">
-                    <h4 class="text-xl font-bold text-primary mb-6 flex items-center gap-2">
-                        <span class="material-symbols-outlined">grade</span> การวัดผลประเมินผล (Source: Quiz)
-                    </h4>
-                    <p class="text-sm text-slate-500 leading-relaxed mb-6">อ้างอิงจาก <b>"แบบทดสอบเก็บคะแนน.doc"</b> และชุดข้อสอบปลายภาค ภาคเรียนที่ 1/2568 มีการจัดทำข้อสอบที่ครอบคลุมมาตรฐานการเรียนรู้</p>
-                    <div class="flex gap-4">
-                        <div class="bg-slate-50 px-4 py-2 rounded-xl text-[10px] font-bold text-primary tracking-widest">DOC REF: QUIZ 68</div>
-                        <div class="bg-slate-50 px-4 py-2 rounded-xl text-[10px] font-bold text-primary tracking-widest">TYPE: FORMAL TEST</div>
-                    </div>
-                </div>
-            </section>
-        </div>
-    </main>
-</body>
-</html>
+<body class="bg-background font-body text-on-surface">
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-headline font-bold tracking-tighter text-[#735C00] dark:text-[#D4AF37]">
+        Academic Curator
+      </div>
+<div class="hidden md:flex space-x-8 items-center">
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-[#735C00] transition-colors duration-300" href="index.html">หน้าแรก</a>
+<a class="text-[#735C00] dark:text-[#D4AF37] border-b-2 border-[#D4AF37] pb-1 font-bold transition-colors duration-300" href="outcomes.html">ผลลัพธ์ผู้เรียน</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-[#735C00] transition-colors duration-300" href="gallery.html">คลังภาพ</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-[#735C00] transition-colors duration-300" href="documents.html">เอกสาร</a>
+<button class="brushed-gold text-on-primary px-6 py-2 rounded-md font-medium scale-95 duration-200 hover:scale-100 shadow-md">
+          ติดต่อ
+        </button>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-primary text-3xl">menu</span>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-6 md:px-12 max-w-7xl mx-auto">
+<header class="mb-16">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8">
+<div class="max-w-2xl">
+<span class="font-label text-xs tracking-[0.2em] text-primary font-bold uppercase mb-4 block">Performance Agreement</span>
+<h1 class="font-headline text-5xl md:text-6xl text-on-surface leading-tight tracking-tight mb-6">
+            ผลลัพธ์การเรียนรู้ <br/><span class="italic text-primary">เชิงประจักษ์</span>
+          </h1>
+<p class="text-lg text-slate-600 leading-relaxed max-w-xl">
+            รวบรวมหลักฐานเชิงประจักษ์จากการจัดการเรียนรู้แบบ Active Learning ในวิชาการงานอาชีพ ป.6 ปีการศึกษา 2568
+          </p>
+</div>
+<div class="flex flex-col items-end">
+<div class="w-24 h-24 rounded-full border-4 border-primary-container flex items-center justify-center mb-2">
+<span class="font-headline text-2xl font-bold text-primary">85%</span>
+</div>
+<span class="font-label text-[10px] tracking-widest text-slate-500 uppercase">อัตราการผ่านเกณฑ์</span>
+</div>
+</div>
+</header>
+<section class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<div class="md:col-span-8 group">
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm transition-all duration-500 hover:shadow-xl flex flex-col md:flex-row h-full border border-outline-variant/10">
+<div class="md:w-1/2 relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="Learning_Activity_01.jpg"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary/90 backdrop-blur-sm text-on-primary text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Innovation</span>
+</div>
+</div>
+<div class="md:w-1/2 p-8 flex flex-col justify-between">
+<div>
+<div class="text-primary font-medium text-sm mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+                ภาคเรียนที่ 1/2568
+              </div>
+<h3 class="font-headline text-2xl mb-4 text-on-surface group-hover:text-primary transition-colors">การจัดการเรียนรู้เชิงรุก (Active Learning)</h3>
+<p class="text-slate-600 leading-relaxed mb-6">
+                การนำกระบวนการจัดการเรียนรู้ที่เน้นผู้เรียนเป็นสำคัญมาใช้ในรายวิชาการงานอาชีพ เพื่อส่งเสริมทักษะการปฏิบัติและกระบวนการทำงานกลุ่ม
+              </p>
+</div>
+<div class="flex items-center justify-between">
+<button class="text-primary font-bold text-sm uppercase tracking-wider flex items-center gap-2 group/btn">
+                รายละเอียด
+                <span class="material-symbols-outlined transition-transform group-hover/btn:translate-x-1">arrow_forward</span>
+</button>
+<span class="material-symbols-outlined text-slate-300 text-3xl">psychology</span>
+</div>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 group">
+<div class="bg-surface-container-low rounded-xl p-8 flex flex-col h-full border border-outline-variant/10 transition-all hover:bg-surface-container-high">
+<div class="flex justify-between items-start mb-6">
+<div class="w-12 h-12 bg-primary-container/20 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Community</span>
+</div>
+<h3 class="font-headline text-xl mb-4 leading-snug">การทำงานเป็นทีมและจิตอาสา</h3>
+<p class="text-sm text-slate-600 mb-8 flex-grow">
+            ส่งเสริมให้นักเรียนรู้จักการช่วยเหลือซึ่งกันและกันผ่านกิจกรรมจิตอาสาและโครงงานคุณธรรม
+          </p>
+<div class="pt-6 border-t border-outline-variant/20 flex justify-between items-center">
+<span class="text-xs font-medium text-slate-400">ป.6/3</span>
+<button class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary shadow-sm hover:scale-110 duration-200">
+<span class="material-symbols-outlined">image</span>
+</button>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 group">
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm transition-all hover:shadow-lg h-full border border-outline-variant/10">
+<div class="h-48 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="Group_Work_01.jpg"/>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 mb-3">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="text-[10px] font-bold text-primary uppercase tracking-widest">Teamwork</span>
+</div>
+<h3 class="font-headline text-lg mb-4">การนำเสนอผลงานกลุ่ม</h3>
+<p class="text-sm text-slate-600 mb-6 line-clamp-2">
+              นักเรียนร่วมกันวิเคราะห์และนำเสนอแนวคิดในหัวข้อ "นวัตกรรมเพื่อชีวิต"
+            </p>
+<button class="text-primary text-xs font-bold uppercase tracking-widest border-b border-primary/30 pb-1 hover:border-primary transition-all">ดูผลงาน</button>
+</div>
+</div>
+</div>
+<div class="md:col-span-8 group">
+<div class="bg-surface-container-low rounded-xl p-8 flex flex-col md:flex-row gap-8 items-center border border-outline-variant/10 transition-all hover:border-primary/20">
+<div class="flex-grow">
+<div class="inline-block px-3 py-1 rounded bg-secondary-container/30 text-secondary text-[10px] font-bold uppercase tracking-widest mb-4">
+              Student Support
+            </div>
+<h3 class="font-headline text-2xl mb-4">การดูแลช่วยเหลือนักเรียน (SDQ)</h3>
+<p class="text-slate-600 leading-relaxed mb-6">
+              การวิเคราะห์ข้อมูลผู้เรียนเป็นรายบุคคลผ่านระบบ SDQ ประจำปี 2568 เพื่อวางแผนการดูแลช่วยเหลือและส่งเสริมศักยภาพนักเรียนชั้น ป.6/3 ให้ตรงจุด
+            </p>
+<div class="flex gap-4">
+<a href="ประเมิน SDQ 2568 ป.6ห้อง3 ปี 68.pdf" target="_blank" class="brushed-gold text-white text-xs font-bold px-6 py-2 rounded uppercase tracking-widest shadow-sm">ดูรายงาน</a>
+<button class="bg-white text-primary text-xs font-bold px-6 py-2 rounded uppercase tracking-widest border border-primary/20 hover:bg-primary/5">Impact Report</button>
+</div>
+</div>
+<div class="flex-shrink-0 grid grid-cols-2 gap-2">
+<div class="w-24 h-24 rounded-lg bg-white p-1 shadow-sm">
+<img class="w-full h-full object-cover rounded" src="Learning_Activity_02.jpg"/>
+</div>
+<div class="w-24 h-24 rounded-lg bg-white p-1 shadow-sm">
+<img class="w-full h-full object-cover rounded" src="Group_Work_02.jpg"/>
+</div>
+<div class="w-24 h-24 rounded-lg bg-white p-1 shadow-sm">
+<img class="w-full h-full object-cover rounded" src="PA_Summary_2568.png"/>
+</div>
+<div class="w-24 h-24 rounded-lg bg-primary flex flex-col items-center justify-center text-on-primary">
+<span class="text-lg font-bold">10+</span>
+<span class="text-[8px] uppercase tracking-tighter">หลักฐาน</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-[#e9f5ff] dark:bg-slate-950 w-full py-12 border-t border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-12 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex flex-col items-center md:items-start gap-2">
+<div class="font-serif text-lg font-bold text-[#735C00]">Academic Curator</div>
+<div class="font-sans text-sm tracking-wide text-slate-600 dark:text-slate-400">© 2568 นางสาวพอใจ. สงวนลิขสิทธิ์.</div>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-slate-500 hover:text-[#735C00] font-sans text-sm tracking-wide hover:underline transition-all" href="#">Privacy Policy</a>
+<a class="text-slate-500 hover:text-[#735C00] font-sans text-sm tracking-wide hover:underline transition-all" href="#">Terms of Service</a>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary">language</span>
+<span class="material-symbols-outlined text-primary">mail</span>
+</div>
+</div>
+</footer>
+</body></html>

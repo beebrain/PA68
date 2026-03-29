@@ -3,98 +3,179 @@
 <head>
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <title>PA Agreement | PA Portfolio 2568</title>
+    <title>Academic Curator | ข้อตกลง PA - นางสาวพอใจ</title>
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet"/>
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
     <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: { "primary": "#004677", "secondary": "#745b00", "accent": "#fcd353", "surface": "#f8f9fe", "on-surface": "#191c20" },
-                    fontFamily: { "headline": ["Plus Jakarta Sans", "Sarabun"], "body": ["Sarabun", "sans-serif"] },
-                },
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed-variant": "#27438a",
+              "tertiary": "#415ba4",
+              "surface-container-highest": "#d5e5f1",
+              "surface-container-low": "#e9f5ff",
+              "tertiary-fixed": "#dbe1ff",
+              "tertiary-fixed-dim": "#b4c5ff",
+              "on-surface": "#0e1d26",
+              "on-primary-fixed-variant": "#574500",
+              "on-surface-variant": "#4d4635",
+              "secondary": "#745b00",
+              "surface-container": "#e0f0fd",
+              "primary-fixed": "#ffe088",
+              "on-error": "#ffffff",
+              "tertiary-container": "#97b0ff",
+              "on-secondary": "#ffffff",
+              "surface-container-lowest": "#ffffff",
+              "inverse-on-surface": "#e4f3ff",
+              "primary-container": "#d4af37",
+              "inverse-surface": "#23323c",
+              "on-primary-container": "#554300",
+              "inverse-primary": "#e9c349",
+              "on-background": "#0e1d26",
+              "surface-bright": "#f5faff",
+              "secondary-fixed": "#ffe08b",
+              "primary": "#735c00",
+              "secondary-container": "#fcd358",
+              "surface-variant": "#d5e5f1",
+              "on-error-container": "#93000a",
+              "on-primary": "#ffffff",
+              "secondary-fixed-dim": "#eac249",
+              "surface-dim": "#ccdce9",
+              "outline": "#7f7663",
+              "surface": "#f5faff",
+              "on-tertiary-container": "#254188",
+              "background": "#f5faff",
+              "surface-tint": "#735c00",
+              "on-tertiary": "#ffffff",
+              "on-secondary-fixed-variant": "#584400",
+              "primary-fixed-dim": "#e9c349",
+              "on-secondary-fixed": "#241a00",
+              "surface-container-high": "#daeaf7",
+              "on-primary-fixed": "#241a00",
+              "error-container": "#ffdad6",
+              "outline-variant": "#d0c5af",
+              "error": "#ba1a1a",
+              "on-tertiary-fixed": "#00174b"
             },
-        }
+            fontFamily: {
+              "headline": ["Noto Serif", "Sarabun", "serif"],
+              "body": ["Be Vietnam Pro", "Sarabun", "sans-serif"],
+              "label": ["Be Vietnam Pro", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
     </script>
-    <style> body { font-family: 'Sarabun', sans-serif; } .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; } </style>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            vertical-align: middle;
+        }
+        .brushed-gold {
+            background: linear-gradient(135deg, #735C00 0%, #D4AF37 100%);
+        }
+    </style>
 </head>
-<body class="bg-surface text-on-surface">
-    <!-- SideNavBar (Shared) -->
-    <aside class="fixed left-0 top-0 h-full w-72 bg-white flex flex-col py-8 z-40 border-r border-slate-100 shadow-sm">
-        <div class="px-8 mb-12 flex items-center gap-4">
-            <div class="w-12 h-12 bg-primary rounded-2xl flex items-center justify-center text-white shadow-lg shadow-primary/20"><span class="material-symbols-outlined text-2xl">school</span></div>
-            <div><h2 class="text-sm font-black text-primary leading-none mb-1">PA PORTFOLIO</h2><p class="text-[10px] text-slate-400 font-bold uppercase tracking-widest">Year 2568</p></div>
-        </div>
-        <nav class="flex-1 px-4 space-y-2">
-            <a href="index.html" class="flex items-center gap-3 px-6 py-4 text-slate-500 hover:bg-slate-50 rounded-xl transition-all"><span class="material-symbols-outlined">dashboard</span><span>Dashboard</span></a>
-            <a href="pa_details.html" class="flex items-center gap-3 px-6 py-4 text-primary font-bold border-l-4 border-accent bg-blue-50/50 rounded-r-xl transition-all"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">description</span><span>PA Agreement</span></a>
-            <a href="outcomes.html" class="flex items-center gap-3 px-6 py-4 text-slate-500 hover:bg-slate-50 rounded-xl transition-all"><span class="material-symbols-outlined">analytics</span><span>Outcomes</span></a>
-            <a href="gallery.html" class="flex items-center gap-3 px-6 py-4 text-slate-500 hover:bg-slate-50 rounded-xl transition-all"><span class="material-symbols-outlined">collections_bookmark</span><span>Gallery</span></a>
-            <a href="documents.html" class="flex items-center gap-3 px-6 py-4 text-slate-500 hover:bg-slate-50 rounded-xl transition-all"><span class="material-symbols-outlined">folder_open</span><span>Documents</span></a>
-        </nav>
-    </aside>
-
-    <main class="ml-72 min-h-screen">
-        <header class="fixed top-0 right-0 left-72 z-30 bg-white/80 backdrop-blur-xl h-20 flex justify-between items-center px-12 border-b border-slate-100">
-            <h1 class="font-headline font-black text-primary text-2xl tracking-tight">Performance Agreement Details</h1>
-            <div class="flex items-center gap-4">
-                <div class="text-right"><p class="text-sm font-bold text-on-surface">นางสาวพอใจ</p><p class="text-[10px] text-slate-500 font-bold uppercase">ครูโรงเรียนเทศบาลท่าอิฐ</p></div>
-                <img class="w-12 h-12 rounded-full border-2 border-primary/10 object-cover shadow-sm" src="Porjai_Profile.jpg" onerror="this.src='https://ui-avatars.com/api/?name=Porjai&background=004677&color=fff'"/>
+<body class="bg-surface font-body text-on-surface">
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-headline font-bold tracking-tighter text-[#735C00] dark:text-[#D4AF37]">
+                Academic Curator
             </div>
-        </header>
-
-        <div class="pt-32 px-16 pb-20 max-w-screen-2xl mx-auto space-y-24">
-            <!-- Content of PA Details (Challenge Issue etc.) -->
-            <section class="bg-primary text-white p-12 rounded-[4rem] shadow-2xl relative overflow-hidden">
-                <div class="absolute right-0 top-0 w-64 h-64 bg-accent opacity-10 rounded-full blur-3xl -mr-20 -mt-20"></div>
-                <div class="relative z-10 grid grid-cols-12 gap-12">
-                    <div class="col-span-4">
-                        <span class="bg-accent text-primary text-[10px] font-black px-4 py-1 rounded-full uppercase tracking-widest mb-6 inline-block">Challenge Issue 2568</span>
-                        <h3 class="text-4xl font-black font-headline leading-none mb-6">ประเด็นท้าทาย <br/><span class="text-accent">เพื่อพัฒนาผู้เรียน</span></h3>
-                        <p class="text-sm opacity-80 leading-relaxed">การแก้ปัญหาทักษะการปฏิบัติงานในวิชาการงานอาชีพ โดยใช้สื่อการสอนรูปแบบดิจิทัล (Digital Learning Resources)</p>
-                    </div>
-                    <div class="col-span-8 bg-white/10 backdrop-blur-md p-8 rounded-[3rem] border border-white/20">
-                        <div class="space-y-8">
-                            <div>
-                                <h4 class="text-accent font-bold mb-2 flex items-center gap-2"><span class="material-symbols-outlined">psychology</span> สภาพปัญหาและความเป็นมา</h4>
-                                <p class="text-xs opacity-90 leading-relaxed">นักเรียนชั้น ป.6 ขาดทักษะความคล่องตัวในการใช้วัสดุอุปกรณ์ และการออกแบบผลงานให้มีความคิดสร้างสรรค์ จึงได้ริเริ่มแนวทางการแก้ปัญหาด้วยกระบวนการ Active Learning ร่วมกับสื่อสาธิตออนไลน์</p>
-                            </div>
-                            <div class="grid grid-cols-2 gap-8">
-                                <div class="bg-white/5 p-4 rounded-2xl">
-                                    <h5 class="text-sm font-bold mb-1 text-accent">เป้าหมายเชิงปริมาณ</h5>
-                                    <p class="text-[11px] opacity-70 italic">นักเรียนร้อยละ 85 มีคะแนนการปฏิบัติงานในระดับ "ดี" ขึ้นไป</p>
-                                </div>
-                                <div class="bg-white/5 p-4 rounded-2xl">
-                                    <h5 class="text-sm font-bold mb-1 text-accent">เป้าหมายเชิงคุณภาพ</h5>
-                                    <p class="text-[11px] opacity-70 italic">นักเรียนสามารถสร้างสรรค์ชิ้นงานอาชีพที่นำไปประยุกต์ใช้ได้จริง</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Pillar Grid -->
-            <section class="grid grid-cols-3 gap-10">
-                <div class="bg-white p-10 rounded-[3rem] shadow-sm border border-slate-50 border-t-8 border-t-primary">
-                    <h4 class="text-2xl font-black text-primary mb-4">ด้านที่ 1</h4>
-                    <p class="text-sm font-bold text-slate-700 mb-2">การจัดการเรียนรู้</p>
-                    <p class="text-xs text-slate-400 leading-relaxed">สร้างหลักสูตรและนวัตกรรมสื่อการสอนวิชาการงานอาชีพ ป.6</p>
-                </div>
-                <div class="bg-white p-10 rounded-[3rem] shadow-sm border border-slate-50 border-t-8 border-t-secondary">
-                    <h4 class="text-2xl font-black text-secondary mb-4">ด้านที่ 2</h4>
-                    <p class="text-sm font-bold text-slate-700 mb-2">การส่งเสริมสนับสนุน</p>
-                    <p class="text-xs text-slate-400 leading-relaxed">จัดทำข้อมูลสารสนเทศผู้เรียนและระบบดูแลช่วยเหลือ (SDQ)</p>
-                </div>
-                <div class="bg-white p-10 rounded-[3rem] shadow-sm border border-slate-50 border-t-8 border-t-accent">
-                    <h4 class="text-2xl font-black text-on-surface mb-4">ด้านที่ 3</h4>
-                    <p class="text-sm font-bold text-slate-700 mb-2">การพัฒนาตนเอง</p>
-                    <p class="text-xs text-slate-400 leading-relaxed">การพัฒนาวิชาชีพ (PLC) และการอบรมสัมมนาอย่างต่อเนื่อง</p>
-                </div>
-            </section>
-        </div>
-    </main>
-</body>
-</html>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-[#735C00] transition-colors duration-300" href="index.html">หน้าแรก</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-[#735C00] transition-colors duration-300" href="outcomes.html">ผลลัพธ์ผู้เรียน</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-[#735C00] transition-colors duration-300" href="gallery.html">คลังภาพ</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-[#735C00] transition-colors duration-300" href="certificates.html">เกียรติบัตร</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-[#735C00] transition-colors duration-300" href="documents.html">เอกสาร</a>
+</div>
+<button class="brushed-gold text-white px-6 py-2 rounded-md font-medium text-sm transition-transform active:scale-95 duration-200">
+                ติดต่อ
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-6 max-w-7xl mx-auto">
+<header class="mb-20">
+<div class="inline-block mb-4">
+<span class="font-label text-xs tracking-[0.2em] uppercase text-primary font-bold">Performance Agreement Details</span>
+<div class="h-0.5 w-12 bg-primary-container mt-1"></div>
+</div>
+<h1 class="font-headline text-5xl md:text-6xl text-on-surface font-bold tracking-tight mb-6">รายละเอียดข้อตกลงพัฒนางาน</h1>
+<p class="text-on-surface-variant max-w-2xl text-lg leading-relaxed">
+                สรุปสาระสำคัญของข้อตกลงในการพัฒนางาน (PA) และประเด็นท้าทายเพื่อพัฒนาคุณภาพการจัดการเรียนรู้ ประจำปีงบประมาณ 2568
+            </p>
+</header>
+<section class="bg-primary text-white p-12 rounded-3xl shadow-2xl relative overflow-hidden mb-20">
+<div class="absolute right-0 top-0 w-64 h-64 bg-secondary-container opacity-20 rounded-full blur-3xl -mr-20 -mt-20"></div>
+<div class="relative z-10 grid md:grid-cols-12 gap-12">
+<div class="md:col-span-4">
+<span class="bg-secondary-container text-on-secondary-container text-[10px] font-black px-4 py-1 rounded-full uppercase tracking-widest mb-6 inline-block">Challenge Issue 2568</span>
+<h3 class="text-4xl font-black font-headline leading-none mb-6">ประเด็นท้าทาย <br/><span class="text-secondary-container italic">เพื่อพัฒนาผู้เรียน</span></h3>
+<p class="text-sm opacity-80 leading-relaxed">การแก้ปัญหาทักษะการปฏิบัติงานในวิชาการงานอาชีพ โดยใช้สื่อการสอนรูปแบบดิจิทัล (Digital Learning Resources)</p>
+</div>
+<div class="md:col-span-8 bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/20">
+<div class="space-y-8">
+<div>
+<h4 class="text-secondary-container font-bold mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined">psychology</span> สภาพปัญหาและความเป็นมา
+</h4>
+<p class="text-sm opacity-90 leading-relaxed">นักเรียนชั้น ป.6 ขาดทักษะความคล่องตัวในการใช้วัสดุอุปกรณ์ และการออกแบบผลงานให้มีความคิดสร้างสรรค์ จึงได้ริเริ่มแนวทางการแก้ปัญหาด้วยกระบวนการ Active Learning ร่วมกับสื่อสาธิตออนไลน์</p>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="bg-white/5 p-4 rounded-xl border border-white/10">
+<h5 class="text-sm font-bold mb-1 text-secondary-container uppercase">เป้าหมายเชิงปริมาณ</h5>
+<p class="text-xs opacity-70 italic">นักเรียนร้อยละ 85 มีคะแนนการปฏิบัติงานในระดับ "ดี" ขึ้นไป</p>
+</div>
+<div class="bg-white/5 p-4 rounded-xl border border-white/10">
+<h5 class="text-sm font-bold mb-1 text-secondary-container uppercase">เป้าหมายเชิงคุณภาพ</h5>
+<p class="text-xs opacity-70 italic">นักเรียนสามารถสร้างสรรค์ชิ้นงานอาชีพที่นำไปประยุกต์ใช้ได้จริง</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-20">
+<div class="bg-white p-10 rounded-2xl shadow-sm border border-outline-variant/10 border-t-8 border-t-primary">
+<div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined">menu_book</span>
+</div>
+<h4 class="text-2xl font-black text-primary mb-2">ด้านที่ 1</h4>
+<p class="text-sm font-bold text-slate-700 mb-4 uppercase tracking-wider">การจัดการเรียนรู้</p>
+<p class="text-sm text-slate-500 leading-relaxed">สร้างและพัฒนาหลักสูตร ออกแบบการจัดการเรียนรู้ และสร้างนวัตกรรมสื่อการสอนวิชาการงานอาชีพ ป.6</p>
+</div>
+<div class="bg-white p-10 rounded-2xl shadow-sm border border-outline-variant/10 border-t-8 border-t-secondary">
+<div class="w-12 h-12 bg-secondary/10 rounded-xl flex items-center justify-center text-secondary mb-6">
+<span class="material-symbols-outlined">support_agent</span>
+</div>
+<h4 class="text-2xl font-black text-secondary mb-2">ด้านที่ 2</h4>
+<p class="text-sm font-bold text-slate-700 mb-4 uppercase tracking-wider">การส่งเสริมสนับสนุน</p>
+<p class="text-sm text-slate-500 leading-relaxed">การจัดทำข้อมูลสารสนเทศผู้เรียน การดูแลช่วยเหลือ และงานธุรการชั้นเรียน ป.6/3</p>
+</div>
+<div class="bg-white p-10 rounded-2xl shadow-sm border border-outline-variant/10 border-t-8 border-t-primary-container">
+<div class="w-12 h-12 bg-primary-container/10 rounded-xl flex items-center justify-center text-primary-container mb-6">
+<span class="material-symbols-outlined">workspace_premium</span>
+</div>
+<h4 class="text-2xl font-black text-on-surface mb-2">ด้านที่ 3</h4>
+<p class="text-sm font-bold text-slate-700 mb-4 uppercase tracking-wider">การพัฒนาตนเอง</p>
+<p class="text-sm text-slate-500 leading-relaxed">การพัฒนาวิชาชีพ (PLC) การอบรมสัมมนา และการนำความรู้มาพัฒนาการจัดการเรียนรู้</p>
+</div>
+</section>
+</main>
+<footer class="w-full py-12 bg-[#e9f5ff] dark:bg-slate-950">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 border-t border-slate-200 dark:border-slate-800 max-w-7xl mx-auto pt-12">
+<div class="font-serif text-lg font-bold text-[#735C00] mb-6 md:mb-0">
+                Academic Curator
+            </div>
+<div class="flex gap-8 mb-6 md:mb-0 font-sans text-sm tracking-wide text-slate-600 dark:text-slate-400 opacity-80">
+                © 2568 นางสาวพอใจ. สงวนลิขสิทธิ์.
+            </div>
+</div>
+</footer>
+</body></html>

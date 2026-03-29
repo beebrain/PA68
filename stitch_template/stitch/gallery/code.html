@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gallery | Academic Curator</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Be+Vietnam+Pro:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed-variant": "#27438a",
+              "tertiary": "#415ba4",
+              "surface-container-highest": "#d5e5f1",
+              "surface-container-low": "#e9f5ff",
+              "tertiary-fixed": "#dbe1ff",
+              "tertiary-fixed-dim": "#b4c5ff",
+              "on-surface": "#0e1d26",
+              "on-primary-fixed-variant": "#574500",
+              "on-surface-variant": "#4d4635",
+              "secondary": "#745b00",
+              "surface-container": "#e0f0fd",
+              "primary-fixed": "#ffe088",
+              "on-error": "#ffffff",
+              "tertiary-container": "#97b0ff",
+              "on-secondary": "#ffffff",
+              "surface-container-lowest": "#ffffff",
+              "inverse-on-surface": "#e4f3ff",
+              "primary-container": "#d4af37",
+              "inverse-surface": "#23323c",
+              "on-primary-container": "#554300",
+              "inverse-primary": "#e9c349",
+              "on-background": "#0e1d26",
+              "surface-bright": "#f5faff",
+              "secondary-fixed": "#ffe08b",
+              "primary": "#735c00",
+              "secondary-container": "#fcd358",
+              "surface-variant": "#d5e5f1",
+              "on-error-container": "#93000a",
+              "on-primary": "#ffffff",
+              "secondary-fixed-dim": "#eac249",
+              "surface-dim": "#ccdce9",
+              "outline": "#7f7663",
+              "surface": "#f5faff",
+              "on-tertiary-container": "#254188",
+              "background": "#f5faff",
+              "surface-tint": "#735c00",
+              "on-tertiary": "#ffffff",
+              "on-secondary-fixed-variant": "#584400",
+              "primary-fixed-dim": "#e9c349",
+              "on-secondary-fixed": "#241a00",
+              "surface-container-high": "#daeaf7",
+              "on-primary-fixed": "#241a00",
+              "error-container": "#ffdad6",
+              "outline-variant": "#d0c5af",
+              "error": "#ba1a1a",
+              "on-tertiary-fixed": "#00174b"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Be Vietnam Pro"],
+              "label": ["Be Vietnam Pro"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .masonry-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            grid-auto-rows: 10px;
+        }
+        .masonry-item {
+            grid-row-end: span 26;
+        }
+        .masonry-item.tall {
+            grid-row-end: span 42;
+        }
+        .masonry-item.wide {
+            grid-row-end: span 32;
+        }
+    </style>
+</head>
+<body class="bg-background font-body text-on-background selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<nav class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-serif font-bold tracking-tighter text-[#735C00] dark:text-[#D4AF37]">
+                Academic Curator
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-[#735C00] transition-colors duration-300" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-[#735C00] transition-colors duration-300" href="#">Activities</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-[#735C00] transition-colors duration-300" href="#">Certificates</a>
+<a class="text-[#735C00] dark:text-[#D4AF37] border-b-2 border-[#D4AF37] pb-1 font-bold transition-colors duration-300" href="#">Gallery</a>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-6 py-2 rounded-md font-medium shadow-md hover:scale-95 transition-all duration-200">
+                    Contact
+                </button>
+</div>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+</header>
+<main class="pt-32 pb-20 px-6 max-w-7xl mx-auto">
+<!-- Hero Section -->
+<section class="mb-20 text-center md:text-left flex flex-col md:flex-row md:items-end justify-between gap-8">
+<div class="max-w-2xl">
+<span class="text-primary font-label text-sm uppercase tracking-[0.2em] mb-4 block">Visual Evidence</span>
+<h1 class="font-headline text-5xl md:text-7xl font-bold text-on-surface tracking-tighter leading-tight">
+                    Educational <span class="italic text-primary">Narratives</span>
+</h1>
+<p class="mt-6 text-on-surface-variant text-lg leading-relaxed font-light">
+                    A curated collection of moments from the classroom, field excursions, and community engagements that define our pedagogical journey.
+                </p>
+</div>
+<div class="flex gap-4 pb-2">
+<div class="h-16 w-[1px] bg-outline-variant hidden md:block"></div>
+<div class="text-left">
+<span class="block text-3xl font-headline font-bold text-primary">120+</span>
+<span class="text-xs font-label uppercase tracking-widest text-on-surface-variant">Archived Moments</span>
+</div>
+</div>
+</section>
+<!-- Category Filter -->
+<nav class="flex flex-wrap gap-4 mb-12 items-center justify-center md:justify-start">
+<button class="px-6 py-2 rounded-full bg-primary text-on-primary font-medium text-sm transition-all shadow-sm">All Collections</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container-highest transition-all text-sm">Classroom Atmosphere</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container-highest transition-all text-sm">Educational Trips</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container-highest transition-all text-sm">Special Events</button>
+</nav>
+<!-- Gallery Grid -->
+<div class="masonry-grid gap-6">
+<!-- Item 1: Classroom Atmosphere -->
+<div class="masonry-item tall group relative overflow-hidden rounded-xl bg-surface-container-lowest">
+<img alt="Classroom setting" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out scale-105 group-hover:scale-100" data-alt="Sunlit modern classroom with wooden desks, students engaged in collaborative group work, warm academic atmosphere with books and plants" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4BwEjcUkjI5koP1HxTZ5tBQg5m8CTQ4S-yz9AaG-dXvVcASPM9As6QHJBgS8xv3YLJ94T4hO5487KbtypEY0hzC3zA7PwMUYODwzXsjdq4itDgjVRVuAjMmH5ajkSdMXIcjF0zCaz3_DPx20rYA_jIgNdOrgmYL-1hXJ503Nsnqia52OlK817AGXdddFWLWzbPLgmrwrWNv58CISh9-x6vPvXkP6UlmXg6Va-jd6Gf-SxnE-ML9g0r5nZcRxBLh0GNUCEReHEvSA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 p-6 flex flex-col justify-end">
+<span class="text-primary-fixed text-xs font-label tracking-widest mb-2 uppercase">Classroom Atmosphere</span>
+<h3 class="text-white font-headline text-xl">Collaborative Inquiry Sessions</h3>
+<p class="text-white/70 text-sm mt-2 line-clamp-2">Students exploring complex problems through peer-to-peer dialogue and active resource sharing.</p>
+</div>
+</div>
+<!-- Item 2: Educational Trips -->
+<div class="masonry-item group relative overflow-hidden rounded-xl bg-surface-container-lowest">
+<img alt="Museum visit" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out scale-105 group-hover:scale-100" data-alt="Group of high school students observing a classical art exhibit in a grand museum gallery with high ceilings and natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSIygXlKL2OcROqDP3Et25CUBtM719xbKxzBLcSurfEZVyIyfA2IGT8K34Jns2LlNltCWELNxipFTu_yYdKRPDtUpadppolX3Eqr69qn_sohDz3FT65loLSTlZ0N43PMubMBEAgV1NiQ-8AexuST1JQHV7uNjodAfCBqv93dgVzfZZemOTszh7PFFwlHkbTlH6beg-Anz2_w-oQZ5RqHaSCbNOclaJm2-PIeca85H1W1G2-eRtCSSIXR2LbgwsiOf0he3JXByGyAo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 p-6 flex flex-col justify-end">
+<span class="text-primary-fixed text-xs font-label tracking-widest mb-2 uppercase">Educational Trips</span>
+<h3 class="text-white font-headline text-xl">Art History Immersion</h3>
+<p class="text-white/70 text-sm mt-2 line-clamp-2">Annual visit to the National Gallery for hands-on analysis of classical Thai masterpieces.</p>
+</div>
+</div>
+<!-- Item 3: Special Events -->
+<div class="masonry-item wide group relative overflow-hidden rounded-xl bg-surface-container-lowest">
+<img alt="Graduation celebration" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out scale-105 group-hover:scale-100" data-alt="Diverse group of graduates throwing caps in the air in front of an ivory colored academic building at sunset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANz5omR1WZAqTQkGovqBm6VVXuvNCfx5HD6H9sy1rgnf0ebX7-uOaBDxtYypH0yZozNRdAL12pKyJgyrzKeM0LSArVo8HydHRoO0FtgIvumZBpb5Ez3lxwfD0l1tyuJGBApjsRQzUeYbOVAL4H6BXPj80M9tadOQbpUWMpWAsucSS_zEFXuBQjE1QZtzdibIHFtpIBWBgYIUBFEFt1rKU7NXU6J0Z5ctMn36M_VaSkk7k1neLdRSCvajvv1ROS-8xGCXclSMxK6uE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 p-6 flex flex-col justify-end">
+<span class="text-primary-fixed text-xs font-label tracking-widest mb-2 uppercase">Special Events</span>
+<h3 class="text-white font-headline text-xl">Commencement Ceremony 2023</h3>
+<p class="text-white/70 text-sm mt-2 line-clamp-2">Celebrating the milestones and achievements of the graduating senior cohort.</p>
+</div>
+</div>
+<!-- Item 4: Classroom Atmosphere -->
+<div class="masonry-item group relative overflow-hidden rounded-xl bg-surface-container-lowest">
+<img alt="Science experiment" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out scale-105 group-hover:scale-100" data-alt="Close-up of a student in safety goggles performing a chemistry experiment with colorful test tubes and soft bokeh background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBi0bMXOa2DrB-t6cu3wXpgNFZ3n2OJ4EIBVE74KzqJKsgKxFK1qndq05zkT8_nUm4_ZBW2m-rymkoGd2-tAERt18qkUhN4wR0At0GFszI23FZc9xOEYhuCdTzZ-fu3Bm7HHg7Wasw6dObFtR0JUxAZ6QtNgVTmdROVy0OJTEOzg2JXzF_gN7AsEIWx4YaM0KCAexx4IFSU1Vz5pCLpa50vP_d1f9Xe-1a3sONdWASIG3FZKspeu9y7iYhsUxu3mir7LEVvcyE37J4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 p-6 flex flex-col justify-end">
+<span class="text-primary-fixed text-xs font-label tracking-widest mb-2 uppercase">Classroom Atmosphere</span>
+<h3 class="text-white font-headline text-xl">Practical Lab Research</h3>
+<p class="text-white/70 text-sm mt-2 line-clamp-2">Applying theoretical chemistry concepts through controlled laboratory experimentation.</p>
+</div>
+</div>
+<!-- Item 5: Educational Trips -->
+<div class="masonry-item tall group relative overflow-hidden rounded-xl bg-surface-container-lowest">
+<img alt="Observatory visit" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out scale-105 group-hover:scale-100" data-alt="Night sky scene with a large telescope and students gathered around, deep blue and purple hues in the sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPaY2Al6U-SQLUQdjU2IPAtrv_epiv7YTlnjiO9IJObccc5I1QwjxG2zuFs5QimskVi3VjHV-OgMajtcxRE33PVYzEejMdliztZM0ineOjG6QdpHHo4FxS5cfUHJlC8e2VLdYl1URDebcw95SWnEar8sbkONIWJi9HTVyMswTPNRfmc6uV2ZwfiIIEwH3f73UCJyKNDZ5d374tfKMqgNKE73zKqw1SjTswCAW-EqofOAdcYLtMyh9YtfMJjxN8mtZymLqE_zWpaco"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 p-6 flex flex-col justify-end">
+<span class="text-primary-fixed text-xs font-label tracking-widest mb-2 uppercase">Educational Trips</span>
+<h3 class="text-white font-headline text-xl">Stargazing at Doi Inthanon</h3>
+<p class="text-white/70 text-sm mt-2 line-clamp-2">Astronomy club field trip to the National Observatory for deep-space observation.</p>
+</div>
+</div>
+<!-- Item 6: Special Events -->
+<div class="masonry-item group relative overflow-hidden rounded-xl bg-surface-container-lowest">
+<img alt="Music festival" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out scale-105 group-hover:scale-100" data-alt="Student orchestra performing on a stage with warm golden spotlights and elegant floral arrangements in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC--yex3MqqUdMEnXrqay2RLjygg9GSsRaow2vi9-rgddeIYzH7QONEav-lBRBebM4fwk2oIeID7lJLG7azGceOsgB5mh8dnWQojyVEVnfIStgxj1WRVkRHDt_ZIwFsSaXFl8_Gn_aaGKC1iav0hzMsd9uDLknLZbNG_NLy-c_t45GX1LeBJJFYqzpxrNESrlztlwm8kvsVG_YOt6tk8e_oMDZIeGn4UiLSbvwGoETeL_fFuUpo-TV6_h411sqoIap-4yZTqRLSx0U"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 p-6 flex flex-col justify-end">
+<span class="text-primary-fixed text-xs font-label tracking-widest mb-2 uppercase">Special Events</span>
+<h3 class="text-white font-headline text-xl">Winter Arts Showcase</h3>
+<p class="text-white/70 text-sm mt-2 line-clamp-2">Highlighting student musical talents during the annual community gala.</p>
+</div>
+</div>
+<!-- Item 7: Classroom Atmosphere -->
+<div class="masonry-item wide group relative overflow-hidden rounded-xl bg-surface-container-lowest">
+<img alt="Technology lab" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out scale-105 group-hover:scale-100" data-alt="Clean minimal technology lab with students working on high-end laptops, soft blue glowing lights and focused expressions" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAj4RkGzTJSleHhsB8gqd0rFACd-Zjs-Ie4EKA16ctLY9Drr72YDqQsxsGhjZUrlKiHIg78mXOmBa4fRdxb7zFSQJQ4wjtUwcTG_8zyPobU03aB8RERajIDHyXT1phCsC3vnJArdAgJeI4Ypyj-Vz9DrMQ2c4bmgchIQW7yRYxA8s-3SzP5LBponKXUeB1ypuer9NT08qNyMips29GXPgafn1fhe9JDYvYg3hmSTzIfSqIer40q5lVX8_53oXsNr8WGgfWn_3qLFHs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 p-6 flex flex-col justify-end">
+<span class="text-primary-fixed text-xs font-label tracking-widest mb-2 uppercase">Classroom Atmosphere</span>
+<h3 class="text-white font-headline text-xl">Coding &amp; Robotics Workshop</h3>
+<p class="text-white/70 text-sm mt-2 line-clamp-2">Bridging the gap between software engineering and hardware interaction.</p>
+</div>
+</div>
+<!-- Item 8: Educational Trips -->
+<div class="masonry-item group relative overflow-hidden rounded-xl bg-surface-container-lowest">
+<img alt="Mountain hiking" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out scale-105 group-hover:scale-100" data-alt="Students hiking through a mountain trail with scenic foggy peaks in the distance, dramatic landscape lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1ve3QYQ0CZa_2K8GC_iyQ7fLvGGMwcWfA-QkDbcz7zbWZJT7DqpPd1rzXlqOjSKQ7KAsi67FMkiPMWvJ8HIH7kpjNKCi0aKmr0rKEH3ovNYeuAYHsWt085QXo3w2pJ3k42hZTOoe4XK3WlFydFlRzEJgBN9ovDb3ju5g_QYY2Z3ELEmd0Q_j_wfH10jJ8p3WXbS_ZC6ujUgcYjDYtKlPV-a5OIJSfBmxOFjYIPb0oavzeuhKHL4lZ8-KveObjRHiGP--CcqcqsGg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 p-6 flex flex-col justify-end">
+<span class="text-primary-fixed text-xs font-label tracking-widest mb-2 uppercase">Educational Trips</span>
+<h3 class="text-white font-headline text-xl">Leadership Wilderness Retreat</h3>
+<p class="text-white/70 text-sm mt-2 line-clamp-2">Developing resilience and team dynamics through environmental exploration.</p>
+</div>
+</div>
+</div>
+<!-- Pagination or Load More -->
+<div class="mt-20 flex justify-center">
+<button class="group flex items-center gap-3 px-10 py-4 border border-outline-variant/30 text-primary font-medium rounded-md hover:bg-surface-container-low transition-all">
+                Load More Discoveries
+                <span class="material-symbols-outlined group-hover:translate-y-1 transition-transform">expand_more</span>
+</button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 bg-[#e9f5ff] dark:bg-slate-950">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 border-t border-slate-200 dark:border-slate-800 pt-12 max-w-7xl mx-auto">
+<div class="mb-6 md:mb-0">
+<div class="font-serif text-lg font-bold text-[#735C00]">Academic Curator</div>
+<p class="font-sans text-sm tracking-wide text-slate-600 dark:text-slate-400 mt-2">© 2024 Academic Curator. All Rights Reserved.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-sans text-sm tracking-wide text-slate-500 hover:text-[#735C00] hover:underline transition-all" href="#">Privacy Policy</a>
+<a class="font-sans text-sm tracking-wide text-slate-500 hover:text-[#735C00] hover:underline transition-all" href="#">Terms of Service</a>
+<a class="font-sans text-sm tracking-wide text-slate-500 hover:text-[#735C00] hover:underline transition-all" href="#">Professional Standards</a>
+</div>
+</div>
+</footer>
+</body></html>
